@@ -1,0 +1,3812 @@
+[
+    {
+        "Symbol":"VOO",
+        "Name":"Vanguard S&P 500 ETF",
+        "assetClass":"Equity",
+        "AUM":723756500000.0,
+        "price":590.7,
+        "change":-0.42,
+        "volume":6459609.0,
+        "holdings":507
+    },
+    {
+        "Symbol":"IVV",
+        "Name":"iShares Core S&P 500 ETF",
+        "assetClass":"Equity",
+        "AUM":651468500000.0,
+        "price":645.64,
+        "change":-0.44,
+        "volume":3808720.0,
+        "holdings":509
+    },
+    {
+        "Symbol":"SPY",
+        "Name":"SPDR S&P 500 ETF Trust",
+        "assetClass":"Equity",
+        "AUM":645383850000.0,
+        "price":642.47,
+        "change":-0.44,
+        "volume":51103650.0,
+        "holdings":504
+    },
+    {
+        "Symbol":"VTI",
+        "Name":"Vanguard Total Stock Market ETF",
+        "assetClass":"Equity",
+        "AUM":518784650000.0,
+        "price":316.65,
+        "change":-0.48,
+        "volume":2789100.0,
+        "holdings":3529
+    },
+    {
+        "Symbol":"QQQ",
+        "Name":"Invesco QQQ Trust Series I",
+        "assetClass":"Equity",
+        "AUM":363471040000.0,
+        "price":570.32,
+        "change":-0.29,
+        "volume":33910409.0,
+        "holdings":102
+    },
+    {
+        "Symbol":"VUG",
+        "Name":"Vanguard Growth ETF",
+        "assetClass":"Equity",
+        "AUM":183018370000.0,
+        "price":457.62,
+        "change":-0.17,
+        "volume":682841.0,
+        "holdings":168
+    },
+    {
+        "Symbol":"VEA",
+        "Name":"Vanguard FTSE Developed Markets ETF",
+        "assetClass":"Equity",
+        "AUM":171857360000.0,
+        "price":58.82,
+        "change":-1.24,
+        "volume":11235077.0,
+        "holdings":3927
+    },
+    {
+        "Symbol":"IEFA",
+        "Name":"iShares Core MSCI EAFE ETF",
+        "assetClass":"Equity",
+        "AUM":149522940000.0,
+        "price":85.99,
+        "change":-1.29,
+        "volume":6591223.0,
+        "holdings":2627
+    },
+    {
+        "Symbol":"VTV",
+        "Name":"Vanguard Value ETF",
+        "assetClass":"Equity",
+        "AUM":142948530000.0,
+        "price":182.03,
+        "change":-0.8,
+        "volume":2103664.0,
+        "holdings":326
+    },
+    {
+        "Symbol":"IWF",
+        "Name":"iShares Russell 1000 Growth ETF",
+        "assetClass":"Equity",
+        "AUM":114440920000.0,
+        "price":444.54,
+        "change":-0.16,
+        "volume":808405.0,
+        "holdings":393
+    },
+    {
+        "Symbol":"VXUS",
+        "Name":"Vanguard Total International Stock ETF",
+        "assetClass":"Equity",
+        "AUM":101713230000.0,
+        "price":71.65,
+        "change":-0.97,
+        "volume":4152658.0,
+        "holdings":8667
+    },
+    {
+        "Symbol":"IEMG",
+        "Name":"iShares Core MSCI Emerging Markets ETF",
+        "assetClass":"Equity",
+        "AUM":101183226000.0,
+        "price":62.59,
+        "change":-0.52,
+        "volume":7015065.0,
+        "holdings":2720
+    },
+    {
+        "Symbol":"VGT",
+        "Name":"Vanguard Information Technology ETF",
+        "assetClass":"Equity",
+        "AUM":98257650000.0,
+        "price":692.48,
+        "change":-0.24,
+        "volume":503156.0,
+        "holdings":319
+    },
+    {
+        "Symbol":"IJH",
+        "Name":"iShares Core S&P Mid-Cap ETF",
+        "assetClass":"Equity",
+        "AUM":97367100000.0,
+        "price":64.71,
+        "change":-0.77,
+        "volume":5856406.0,
+        "holdings":411
+    },
+    {
+        "Symbol":"VWO",
+        "Name":"Vanguard FTSE Emerging Markets ETF",
+        "assetClass":"Equity",
+        "AUM":95937230000.0,
+        "price":51.95,
+        "change":-0.42,
+        "volume":6003642.0,
+        "holdings":5052
+    },
+    {
+        "Symbol":"VIG",
+        "Name":"Vanguard Dividend Appreciation ETF",
+        "assetClass":"Equity",
+        "AUM":94759690000.0,
+        "price":209.83,
+        "change":-0.74,
+        "volume":698110.0,
+        "holdings":340
+    },
+    {
+        "Symbol":"VO",
+        "Name":"Vanguard Mid-Cap ETF",
+        "assetClass":"Equity",
+        "AUM":86160240000.0,
+        "price":288.63,
+        "change":-0.72,
+        "volume":411252.0,
+        "holdings":301
+    },
+    {
+        "Symbol":"XLK",
+        "Name":"Technology Select Sector SPDR Fund",
+        "assetClass":"Equity",
+        "AUM":82798680000.0,
+        "price":261.83,
+        "change":-0.22,
+        "volume":5337743.0,
+        "holdings":71
+    },
+    {
+        "Symbol":"IJR",
+        "Name":"iShares Core S&P Small Cap ETF",
+        "assetClass":"Equity",
+        "AUM":82214570000.0,
+        "price":117.38,
+        "change":-0.95,
+        "volume":6941204.0,
+        "holdings":613
+    },
+    {
+        "Symbol":"SPLG",
+        "Name":"SPDR Portfolio S&P 500 ETF",
+        "assetClass":"Equity",
+        "AUM":81706580000.0,
+        "price":75.6,
+        "change":-0.41,
+        "volume":8249369.0,
+        "holdings":506
+    },
+    {
+        "Symbol":"ITOT",
+        "Name":"iShares Core S&P Total U.S. Stock Market ETF",
+        "assetClass":"Equity",
+        "AUM":73805860000.0,
+        "price":140.66,
+        "change":-0.44,
+        "volume":1284772.0,
+        "holdings":2470
+    },
+    {
+        "Symbol":"RSP",
+        "Name":"Invesco S&P 500 Equal Weight ETF",
+        "assetClass":"Equity",
+        "AUM":72928860000.0,
+        "price":188.04,
+        "change":-0.77,
+        "volume":12114986.0,
+        "holdings":508
+    },
+    {
+        "Symbol":"SCHD",
+        "Name":"Schwab US Dividend Equity ETF",
+        "assetClass":"Equity",
+        "AUM":71452930000.0,
+        "price":27.77,
+        "change":-0.64,
+        "volume":12546205.0,
+        "holdings":103
+    },
+    {
+        "Symbol":"EFA",
+        "Name":"iShares MSCI EAFE ETF",
+        "assetClass":"Equity",
+        "AUM":66127910000.0,
+        "price":92.0,
+        "change":-1.32,
+        "volume":11695302.0,
+        "holdings":722
+    },
+    {
+        "Symbol":"VB",
+        "Name":"Vanguard Small-Cap ETF",
+        "assetClass":"Equity",
+        "AUM":64664744000.0,
+        "price":250.51,
+        "change":-0.75,
+        "volume":600284.0,
+        "holdings":1342
+    },
+    {
+        "Symbol":"VYM",
+        "Name":"Vanguard High Dividend Yield Index ETF",
+        "assetClass":"Equity",
+        "AUM":63306920000.0,
+        "price":138.28,
+        "change":-0.63,
+        "volume":991670.0,
+        "holdings":583
+    },
+    {
+        "Symbol":"IWM",
+        "Name":"iShares Russell 2000 ETF",
+        "assetClass":"Equity",
+        "AUM":63041966000.0,
+        "price":232.36,
+        "change":-1.05,
+        "volume":28280589.0,
+        "holdings":1980
+    },
+    {
+        "Symbol":"IWD",
+        "Name":"iShares Russell 1000 Value ETF",
+        "assetClass":"Equity",
+        "AUM":62554116000.0,
+        "price":200.41,
+        "change":-0.67,
+        "volume":3036839.0,
+        "holdings":875
+    },
+    {
+        "Symbol":"IVW",
+        "Name":"iShares S&P 500 Growth ETF",
+        "assetClass":"Equity",
+        "AUM":62125797000.0,
+        "price":114.75,
+        "change":-0.16,
+        "volume":1553232.0,
+        "holdings":217
+    },
+    {
+        "Symbol":"SCHX",
+        "Name":"Schwab U.S. Large-Cap ETF",
+        "assetClass":"Equity",
+        "AUM":57900708000.0,
+        "price":25.45,
+        "change":-0.43,
+        "volume":9988190.0,
+        "holdings":751
+    },
+    {
+        "Symbol":"QQQM",
+        "Name":"Invesco NASDAQ 100 ETF",
+        "assetClass":"Equity",
+        "AUM":57616960000.0,
+        "price":234.78,
+        "change":-0.29,
+        "volume":3177157.0,
+        "holdings":106
+    },
+    {
+        "Symbol":"QUAL",
+        "Name":"iShares MSCI USA Quality Factor ETF",
+        "assetClass":"Equity",
+        "AUM":53503922000.0,
+        "price":188.41,
+        "change":-0.5,
+        "volume":757762.0,
+        "holdings":130
+    },
+    {
+        "Symbol":"XLF",
+        "Name":"Financial Select Sector SPDR Fund",
+        "assetClass":"Equity",
+        "AUM":51941364000.0,
+        "price":53.26,
+        "change":-0.58,
+        "volume":24736429.0,
+        "holdings":77
+    },
+    {
+        "Symbol":"VT",
+        "Name":"Vanguard Total World Stock ETF",
+        "assetClass":"Equity",
+        "AUM":51722842000.0,
+        "price":133.57,
+        "change":-0.65,
+        "volume":1977099.0,
+        "holdings":10046
+    },
+    {
+        "Symbol":"SCHF",
+        "Name":"Schwab International Equity ETF",
+        "assetClass":"Equity",
+        "AUM":50337858000.0,
+        "price":22.78,
+        "change":-1.26,
+        "volume":6558007.0,
+        "holdings":1451
+    },
+    {
+        "Symbol":"VEU",
+        "Name":"Vanguard FTSE All-World ex-US Index Fund",
+        "assetClass":"Equity",
+        "AUM":48868250000.0,
+        "price":69.67,
+        "change":-1.02,
+        "volume":1579119.0,
+        "holdings":3871
+    },
+    {
+        "Symbol":"IXUS",
+        "Name":"iShares Core MSCI Total International Stock ETF",
+        "assetClass":"Equity",
+        "AUM":47643370000.0,
+        "price":80.14,
+        "change":-1.04,
+        "volume":1097756.0,
+        "holdings":4250
+    },
+    {
+        "Symbol":"SCHG",
+        "Name":"Schwab U.S. Large-Cap Growth ETF",
+        "assetClass":"Equity",
+        "AUM":46947000000.0,
+        "price":30.44,
+        "change":-0.16,
+        "volume":9672133.0,
+        "holdings":230
+    },
+    {
+        "Symbol":"VV",
+        "Name":"Vanguard Large-Cap ETF",
+        "assetClass":"Equity",
+        "AUM":43793363000.0,
+        "price":296.53,
+        "change":-0.49,
+        "volume":199191.0,
+        "holdings":471
+    },
+    {
+        "Symbol":"IWR",
+        "Name":"iShares Russell Midcap ETF",
+        "assetClass":"Equity",
+        "AUM":43462185000.0,
+        "price":95.49,
+        "change":-0.66,
+        "volume":1673206.0,
+        "holdings":822
+    },
+    {
+        "Symbol":"IWB",
+        "Name":"iShares Russell 1000 ETF",
+        "assetClass":"Equity",
+        "AUM":41931362000.0,
+        "price":353.06,
+        "change":-0.41,
+        "volume":836271.0,
+        "holdings":1018
+    },
+    {
+        "Symbol":"JEPI",
+        "Name":"JPMorgan Equity Premium Income ETF",
+        "assetClass":"Equity",
+        "AUM":41084195000.0,
+        "price":57.04,
+        "change":-0.58,
+        "volume":3694095.0,
+        "holdings":126
+    },
+    {
+        "Symbol":"IVE",
+        "Name":"iShares S&P 500 Value ETF",
+        "assetClass":"Equity",
+        "AUM":40580112000.0,
+        "price":202.48,
+        "change":-0.7,
+        "volume":344871.0,
+        "holdings":404
+    },
+    {
+        "Symbol":"SPYG",
+        "Name":"SPDR Portfolio S&P 500 Growth ETF",
+        "assetClass":"Equity",
+        "AUM":39627014000.0,
+        "price":99.37,
+        "change":-0.17,
+        "volume":1619903.0,
+        "holdings":214
+    },
+    {
+        "Symbol":"DIA",
+        "Name":"SPDR Dow Jones Industrial Average ETF Trust",
+        "assetClass":"Equity",
+        "AUM":38792510000.0,
+        "price":453.07,
+        "change":-0.78,
+        "volume":3747074.0,
+        "holdings":31
+    },
+    {
+        "Symbol":"DFAC",
+        "Name":"Dimensional U.S. Core Equity 2 ETF",
+        "assetClass":"Equity",
+        "AUM":36404007000.0,
+        "price":37.59,
+        "change":-0.53,
+        "volume":1259685.0,
+        "holdings":2581
+    },
+    {
+        "Symbol":"SCHB",
+        "Name":"Schwab U.S. Broad Market ETF",
+        "assetClass":"Equity",
+        "AUM":35510088000.0,
+        "price":24.82,
+        "change":-0.44,
+        "volume":4674099.0,
+        "holdings":2391
+    },
+    {
+        "Symbol":"VNQ",
+        "Name":"Vanguard Real Estate ETF",
+        "assetClass":"Equity",
+        "AUM":33907405000.0,
+        "price":91.65,
+        "change":-0.57,
+        "volume":2954256.0,
+        "holdings":159
+    },
+    {
+        "Symbol":"XLV",
+        "Name":"Health Care Select Sector SPDR Fund",
+        "assetClass":"Equity",
+        "AUM":33493234000.0,
+        "price":136.2,
+        "change":-1.43,
+        "volume":10673840.0,
+        "holdings":62
+    },
+    {
+        "Symbol":"DGRO",
+        "Name":"iShares Core Dividend Growth ETF",
+        "assetClass":"Equity",
+        "AUM":33311678000.0,
+        "price":66.55,
+        "change":-0.73,
+        "volume":1254939.0,
+        "holdings":406
+    },
+    {
+        "Symbol":"VONG",
+        "Name":"Vanguard Russell 1000 Growth ETF",
+        "assetClass":"Equity",
+        "AUM":30605801000.0,
+        "price":114.34,
+        "change":-0.21,
+        "volume":602839.0,
+        "holdings":393
+    },
+    {
+        "Symbol":"VBR",
+        "Name":"Vanguard Small Cap Value ETF",
+        "assetClass":"Equity",
+        "AUM":30498986000.0,
+        "price":207.65,
+        "change":-0.71,
+        "volume":343546.0,
+        "holdings":840
+    },
+    {
+        "Symbol":"MGK",
+        "Name":"Vanguard Mega Cap Growth ETF",
+        "assetClass":"Equity",
+        "AUM":28885810000.0,
+        "price":383.42,
+        "change":-0.15,
+        "volume":187090.0,
+        "holdings":72
+    },
+    {
+        "Symbol":"JEPQ",
+        "Name":"JPMorgan NASDAQ Equity Premium Income ETF",
+        "assetClass":"Equity",
+        "AUM":28797053000.0,
+        "price":55.61,
+        "change":-0.11,
+        "volume":4371834.0,
+        "holdings":108
+    },
+    {
+        "Symbol":"SPDW",
+        "Name":"SPDR Portfolio Developed World ex-US ETF",
+        "assetClass":"Equity",
+        "AUM":28580815000.0,
+        "price":41.82,
+        "change":-1.18,
+        "volume":2915537.0,
+        "holdings":2399
+    },
+    {
+        "Symbol":"EFV",
+        "Name":"iShares MSCI EAFE Value ETF",
+        "assetClass":"Equity",
+        "AUM":27944122000.0,
+        "price":67.42,
+        "change":-1.46,
+        "volume":1544386.0,
+        "holdings":449
+    },
+    {
+        "Symbol":"SPYV",
+        "Name":"SPDR Portfolio S&P 500 Value ETF",
+        "assetClass":"Equity",
+        "AUM":27710822000.0,
+        "price":54.28,
+        "change":-0.71,
+        "volume":1697192.0,
+        "holdings":400
+    },
+    {
+        "Symbol":"VGK",
+        "Name":"Vanguard FTSE Europe ETF",
+        "assetClass":"Equity",
+        "AUM":26969623000.0,
+        "price":79.0,
+        "change":-1.48,
+        "volume":1852965.0,
+        "holdings":1255
+    },
+    {
+        "Symbol":"SMH",
+        "Name":"VanEck Semiconductor ETF",
+        "assetClass":"Equity",
+        "AUM":26562120000.0,
+        "price":293.92,
+        "change":0.1,
+        "volume":4953609.0,
+        "holdings":26
+    },
+    {
+        "Symbol":"XLE",
+        "Name":"Energy Select Sector SPDR Fund",
+        "assetClass":"Equity",
+        "AUM":26357200000.0,
+        "price":88.37,
+        "change":0.26,
+        "volume":11703134.0,
+        "holdings":25
+    },
+    {
+        "Symbol":"TQQQ",
+        "Name":"ProShares UltraPro QQQ",
+        "assetClass":"Equity",
+        "AUM":25052514000.0,
+        "price":89.59,
+        "change":-0.87,
+        "volume":39930257.0,
+        "holdings":123
+    },
+    {
+        "Symbol":"XLC",
+        "Name":"Communication Services Select Sector SPDR Fund",
+        "assetClass":"Equity",
+        "AUM":24700300000.0,
+        "price":111.49,
+        "change":0.16,
+        "volume":5674088.0,
+        "holdings":27
+    },
+    {
+        "Symbol":"IUSG",
+        "Name":"iShares Core S&P U.S. Growth ETF",
+        "assetClass":"Equity",
+        "AUM":23980995000.0,
+        "price":156.72,
+        "change":-0.17,
+        "volume":246131.0,
+        "holdings":463
+    },
+    {
+        "Symbol":"USMV",
+        "Name":"iShares MSCI USA Min Vol Factor ETF",
+        "assetClass":"Equity",
+        "AUM":23512156000.0,
+        "price":93.68,
+        "change":-0.91,
+        "volume":2235168.0,
+        "holdings":182
+    },
+    {
+        "Symbol":"VXF",
+        "Name":"Vanguard Extended Market ETF",
+        "assetClass":"Equity",
+        "AUM":23083745000.0,
+        "price":203.49,
+        "change":-0.74,
+        "volume":581419.0,
+        "holdings":3431
+    },
+    {
+        "Symbol":"MDY",
+        "Name":"SPDR S&P Midcap 400 ETF Trust",
+        "assetClass":"Equity",
+        "AUM":23060530000.0,
+        "price":590.69,
+        "change":-0.82,
+        "volume":688323.0,
+        "holdings":402
+    },
+    {
+        "Symbol":"XLI",
+        "Name":"Industrial Select Sector SPDR Fund",
+        "assetClass":"Equity",
+        "AUM":23045444000.0,
+        "price":151.61,
+        "change":-1.0,
+        "volume":6862907.0,
+        "holdings":81
+    },
+    {
+        "Symbol":"XLY",
+        "Name":"Consumer Discretionary Select Sector SPDR Fund",
+        "assetClass":"Equity",
+        "AUM":22589567000.0,
+        "price":232.63,
+        "change":-0.2,
+        "volume":4912235.0,
+        "holdings":54
+    },
+    {
+        "Symbol":"IYW",
+        "Name":"iShares U.S. Technology ETF",
+        "assetClass":"Equity",
+        "AUM":22553645000.0,
+        "price":181.17,
+        "change":-0.13,
+        "volume":429978.0,
+        "holdings":145
+    },
+    {
+        "Symbol":"DYNF",
+        "Name":"iShares U.S. Equity Factor Rotation Active ETF",
+        "assetClass":"Equity",
+        "AUM":22070348000.0,
+        "price":56.9,
+        "change":-0.3,
+        "volume":1383135.0,
+        "holdings":121
+    },
+    {
+        "Symbol":"ACWI",
+        "Name":"iShares MSCI ACWI ETF",
+        "assetClass":"Equity",
+        "AUM":21826042000.0,
+        "price":133.35,
+        "change":-0.65,
+        "volume":2009542.0,
+        "holdings":2335
+    },
+    {
+        "Symbol":"OEF",
+        "Name":"iShares S&P 100 ETF",
+        "assetClass":"Equity",
+        "AUM":21679774000.0,
+        "price":318.96,
+        "change":-0.12,
+        "volume":362109.0,
+        "holdings":106
+    },
+    {
+        "Symbol":"IUSV",
+        "Name":"iShares Core S&P US Value ETF",
+        "assetClass":"Equity",
+        "AUM":21663154000.0,
+        "price":98.2275,
+        "change":-0.61,
+        "volume":458512.0,
+        "holdings":699
+    },
+    {
+        "Symbol":"XLU",
+        "Name":"Utilities Select Sector SPDR Fund",
+        "assetClass":"Equity",
+        "AUM":21363171000.0,
+        "price":85.07,
+        "change":-1.13,
+        "volume":8488748.0,
+        "holdings":34
+    },
+    {
+        "Symbol":"IDEV",
+        "Name":"iShares Core MSCI International Developed Markets ETF",
+        "assetClass":"Equity",
+        "AUM":21148662000.0,
+        "price":78.53,
+        "change":-1.21,
+        "volume":683870.0,
+        "holdings":2260
+    },
+    {
+        "Symbol":"CGDV",
+        "Name":"Capital Group Dividend Value ETF",
+        "assetClass":"Equity",
+        "AUM":20721291000.0,
+        "price":41.21,
+        "change":-0.63,
+        "volume":2601853.0,
+        "holdings":59
+    },
+    {
+        "Symbol":"SDY",
+        "Name":"SPDR S&P Dividend ETF",
+        "assetClass":"Equity",
+        "AUM":20578494000.0,
+        "price":141.52,
+        "change":-1.01,
+        "volume":184360.0,
+        "holdings":152
+    },
+    {
+        "Symbol":"DVY",
+        "Name":"iShares Select Dividend ETF",
+        "assetClass":"Equity",
+        "AUM":20385747000.0,
+        "price":141.19,
+        "change":-0.7,
+        "volume":388853.0,
+        "holdings":107
+    },
+    {
+        "Symbol":"IWP",
+        "Name":"iShares Russell Mid-Cap Growth ETF",
+        "assetClass":"Equity",
+        "AUM":19919575000.0,
+        "price":140.74,
+        "change":-0.64,
+        "volume":1412164.0,
+        "holdings":284
+    },
+    {
+        "Symbol":"COWZ",
+        "Name":"Pacer US Cash Cows 100 ETF",
+        "assetClass":"Equity",
+        "AUM":19773571000.0,
+        "price":57.72,
+        "change":-0.57,
+        "volume":1305074.0,
+        "holdings":104
+    },
+    {
+        "Symbol":"VBK",
+        "Name":"Vanguard Small-Cap Growth ETF",
+        "assetClass":"Equity",
+        "AUM":19432524000.0,
+        "price":289.3,
+        "change":-0.91,
+        "volume":167455.0,
+        "holdings":574
+    },
+    {
+        "Symbol":"FNDX",
+        "Name":"Schwab Fundamental U.S. Large Company ETF",
+        "assetClass":"Equity",
+        "AUM":19415040000.0,
+        "price":25.6,
+        "change":-0.47,
+        "volume":4297460.0,
+        "holdings":739
+    },
+    {
+        "Symbol":"VOOG",
+        "Name":"Vanguard S&P 500 Growth ETF",
+        "assetClass":"Equity",
+        "AUM":18993263000.0,
+        "price":413.92,
+        "change":-0.12,
+        "volume":164360.0,
+        "holdings":216
+    },
+    {
+        "Symbol":"EEM",
+        "Name":"iShares MSCI Emerging Markets ETF",
+        "assetClass":"Equity",
+        "AUM":18916487000.0,
+        "price":50.34,
+        "change":-0.57,
+        "volume":23492944.0,
+        "holdings":1232
+    },
+    {
+        "Symbol":"VOE",
+        "Name":"Vanguard Mid-Cap Value ETF",
+        "assetClass":"Equity",
+        "AUM":18704914000.0,
+        "price":172.47,
+        "change":-0.83,
+        "volume":182025.0,
+        "holdings":189
+    },
+    {
+        "Symbol":"MTUM",
+        "Name":"iShares MSCI USA Momentum Factor ETF",
+        "assetClass":"Equity",
+        "AUM":18033605000.0,
+        "price":242.84,
+        "change":-0.34,
+        "volume":621058.0,
+        "holdings":130
+    },
+    {
+        "Symbol":"SCHA",
+        "Name":"Schwab U.S. Small-Cap ETF",
+        "assetClass":"Equity",
+        "AUM":17892550000.0,
+        "price":27.04,
+        "change":-0.81,
+        "volume":5585525.0,
+        "holdings":1698
+    },
+    {
+        "Symbol":"GDX",
+        "Name":"VanEck Gold Miners ETF",
+        "assetClass":"Equity",
+        "AUM":17424652000.0,
+        "price":60.26,
+        "change":0.13,
+        "volume":8377860.0,
+        "holdings":66
+    },
+    {
+        "Symbol":"AVUV",
+        "Name":"Avantis U.S. Small Cap Value ETF",
+        "assetClass":"Equity",
+        "AUM":17352206000.0,
+        "price":98.57,
+        "change":-0.45,
+        "volume":742810.0,
+        "holdings":767
+    },
+    {
+        "Symbol":"VOT",
+        "Name":"Vanguard Mid-Cap Growth ETF",
+        "assetClass":"Equity",
+        "AUM":17349962000.0,
+        "price":286.3,
+        "change":-0.62,
+        "volume":112853.0,
+        "holdings":127
+    },
+    {
+        "Symbol":"FNDF",
+        "Name":"Schwab Fundamental International Equity ETF",
+        "assetClass":"Equity",
+        "AUM":17291141000.0,
+        "price":42.22,
+        "change":-1.26,
+        "volume":2330485.0,
+        "holdings":945
+    },
+    {
+        "Symbol":"XLP",
+        "Name":"Consumer Staples Select Sector SPDR Fund",
+        "assetClass":"Equity",
+        "AUM":16541763000.0,
+        "price":81.06,
+        "change":-1.71,
+        "volume":20228586.0,
+        "holdings":41
+    },
+    {
+        "Symbol":"IWV",
+        "Name":"iShares Russell 3000 ETF",
+        "assetClass":"Equity",
+        "AUM":16271626000.0,
+        "price":365.69,
+        "change":-0.43,
+        "volume":172762.0,
+        "holdings":2607
+    },
+    {
+        "Symbol":"DGRW",
+        "Name":"WisdomTree US Quality Dividend Growth Fund",
+        "assetClass":"Equity",
+        "AUM":16191076000.0,
+        "price":87.25,
+        "change":-0.65,
+        "volume":578006.0,
+        "holdings":301
+    },
+    {
+        "Symbol":"DFUS",
+        "Name":"Dimensional U.S. Equity Market ETF",
+        "assetClass":"Equity",
+        "AUM":16122964000.0,
+        "price":69.86,
+        "change":-0.46,
+        "volume":340834.0,
+        "holdings":2440
+    },
+    {
+        "Symbol":"RDVY",
+        "Name":"First Trust Rising Dividend Achievers ETF",
+        "assetClass":"Equity",
+        "AUM":16096078000.0,
+        "price":65.59,
+        "change":-0.43,
+        "volume":1221066.0,
+        "holdings":78
+    },
+    {
+        "Symbol":"EWJ",
+        "Name":"iShares MSCI Japan ETF",
+        "assetClass":"Equity",
+        "AUM":15510548000.0,
+        "price":79.05,
+        "change":-1.21,
+        "volume":5392554.0,
+        "holdings":189
+    },
+    {
+        "Symbol":"VHT",
+        "Name":"Vanguard Health Care ETF",
+        "assetClass":"Equity",
+        "AUM":15230492000.0,
+        "price":252.63,
+        "change":-1.49,
+        "volume":222729.0,
+        "holdings":410
+    },
+    {
+        "Symbol":"SPHQ",
+        "Name":"Invesco S&P 500 Quality ETF",
+        "assetClass":"Equity",
+        "AUM":14879237000.0,
+        "price":72.11,
+        "change":-0.83,
+        "volume":1433965.0,
+        "holdings":103
+    },
+    {
+        "Symbol":"CGGR",
+        "Name":"Capital Group Growth ETF",
+        "assetClass":"Equity",
+        "AUM":14855431000.0,
+        "price":42.14,
+        "change":-0.26,
+        "volume":2412455.0,
+        "holdings":111
+    },
+    {
+        "Symbol":"FTEC",
+        "Name":"Fidelity MSCI Information Technology Index ETF",
+        "assetClass":"Equity",
+        "AUM":14699148000.0,
+        "price":206.0,
+        "change":-0.26,
+        "volume":197624.0,
+        "holdings":283
+    },
+    {
+        "Symbol":"IWY",
+        "Name":"iShares Russell Top 200 Growth ETF",
+        "assetClass":"Equity",
+        "AUM":14585068000.0,
+        "price":257.88,
+        "change":-0.18,
+        "volume":128502.0,
+        "holdings":115
+    },
+    {
+        "Symbol":"ESGU",
+        "Name":"iShares ESG Aware MSCI USA ETF",
+        "assetClass":"Equity",
+        "AUM":14037754000.0,
+        "price":140.43,
+        "change":-0.46,
+        "volume":1086931.0,
+        "holdings":294
+    },
+    {
+        "Symbol":"GSLC",
+        "Name":"TR Activebeta US Large Cap Equity ETF",
+        "assetClass":"Equity",
+        "AUM":13946244000.0,
+        "price":126.12,
+        "change":-0.44,
+        "volume":198569.0,
+        "holdings":431
+    },
+    {
+        "Symbol":"BBJP",
+        "Name":"JPMorgan BetaBuilders Japan ETF",
+        "assetClass":"Equity",
+        "AUM":13879475000.0,
+        "price":65.33,
+        "change":-1.16,
+        "volume":690707.0,
+        "holdings":196
+    },
+    {
+        "Symbol":"IWS",
+        "Name":"iShares Russell Mid-Cap Value ETF",
+        "assetClass":"Equity",
+        "AUM":13784741000.0,
+        "price":138.24,
+        "change":-0.65,
+        "volume":183246.0,
+        "holdings":724
+    },
+    {
+        "Symbol":"SPMD",
+        "Name":"SPDR Portfolio S&P 400 Mid Cap ETF",
+        "assetClass":"Equity",
+        "AUM":13776622000.0,
+        "price":56.7,
+        "change":-0.79,
+        "volume":1177394.0,
+        "holdings":404
+    },
+    {
+        "Symbol":"SOXX",
+        "Name":"iShares Semiconductor ETF",
+        "assetClass":"Equity",
+        "AUM":13620276000.0,
+        "price":248.51,
+        "change":-0.23,
+        "volume":3566673.0,
+        "holdings":35
+    },
+    {
+        "Symbol":"VONV",
+        "Name":"Vanguard Russell 1000 Value ETF",
+        "assetClass":"Equity",
+        "AUM":13302634000.0,
+        "price":87.92,
+        "change":-0.69,
+        "volume":543155.0,
+        "holdings":879
+    },
+    {
+        "Symbol":"EFG",
+        "Name":"iShares MSCI EAFE Growth ETF",
+        "assetClass":"Equity",
+        "AUM":13129435000.0,
+        "price":111.33,
+        "change":-1.38,
+        "volume":467489.0,
+        "holdings":384
+    },
+    {
+        "Symbol":"DFIV",
+        "Name":"Dimensional International Value ETF",
+        "assetClass":"Equity",
+        "AUM":13097761000.0,
+        "price":45.63,
+        "change":-1.21,
+        "volume":1042814.0,
+        "holdings":531
+    },
+    {
+        "Symbol":"SPEM",
+        "Name":"SPDR Portfolio Emerging Markets ETF",
+        "assetClass":"Equity",
+        "AUM":13088177000.0,
+        "price":44.83,
+        "change":-0.4,
+        "volume":1461158.0,
+        "holdings":3028
+    },
+    {
+        "Symbol":"SCHV",
+        "Name":"Schwab U.S. Large-Cap Value ETF",
+        "assetClass":"Equity",
+        "AUM":13046286000.0,
+        "price":28.58,
+        "change":-0.73,
+        "volume":2883065.0,
+        "holdings":526
+    },
+    {
+        "Symbol":"EMXC",
+        "Name":"iShares MSCI Emerging Markets ex China ETF",
+        "assetClass":"Equity",
+        "AUM":12847314000.0,
+        "price":64.27,
+        "change":-0.66,
+        "volume":1133198.0,
+        "holdings":687
+    },
+    {
+        "Symbol":"IQLT",
+        "Name":"iShares MSCI Intl Quality Factor ETF",
+        "assetClass":"Equity",
+        "AUM":12785939000.0,
+        "price":43.24,
+        "change":-1.23,
+        "volume":840008.0,
+        "holdings":337
+    },
+    {
+        "Symbol":"VFH",
+        "Name":"Vanguard Financials ETF",
+        "assetClass":"Equity",
+        "AUM":12656463000.0,
+        "price":130.44,
+        "change":-0.55,
+        "volume":366728.0,
+        "holdings":417
+    },
+    {
+        "Symbol":"MOAT",
+        "Name":"VanEck Morningstar Wide Moat ETF",
+        "assetClass":"Equity",
+        "AUM":12607774000.0,
+        "price":98.4,
+        "change":-0.79,
+        "volume":457059.0,
+        "holdings":55
+    },
+    {
+        "Symbol":"VYMI",
+        "Name":"Vanguard International High Dividend Yield ETF",
+        "assetClass":"Equity",
+        "AUM":12151266000.0,
+        "price":84.44,
+        "change":-1.23,
+        "volume":920703.0,
+        "holdings":1655
+    },
+    {
+        "Symbol":"SPSM",
+        "Name":"SPDR Portfolio S&P 600 Small Cap ETF",
+        "assetClass":"Equity",
+        "AUM":12053792000.0,
+        "price":45.76,
+        "change":-0.97,
+        "volume":1114127.0,
+        "holdings":610
+    },
+    {
+        "Symbol":"IWO",
+        "Name":"iShares Russell 2000 Growth ETF",
+        "assetClass":"Equity",
+        "AUM":11968892000.0,
+        "price":304.02,
+        "change":-1.06,
+        "volume":291920.0,
+        "holdings":1097
+    },
+    {
+        "Symbol":"AVEM",
+        "Name":"Avantis Emerging Markets Equity ETF",
+        "assetClass":"Equity",
+        "AUM":11926608000.0,
+        "price":71.75,
+        "change":-0.47,
+        "volume":544333.0,
+        "holdings":3686
+    },
+    {
+        "Symbol":"DFUV",
+        "Name":"Dimensional US Marketwide Value ETF",
+        "assetClass":"Equity",
+        "AUM":11923777000.0,
+        "price":44.05,
+        "change":-0.63,
+        "volume":294169.0,
+        "holdings":1368
+    },
+    {
+        "Symbol":"SCHM",
+        "Name":"Schwab U.S. Mid-Cap ETF",
+        "assetClass":"Equity",
+        "AUM":11839040000.0,
+        "price":29.36,
+        "change":-0.74,
+        "volume":1859049.0,
+        "holdings":496
+    },
+    {
+        "Symbol":"VTWO",
+        "Name":"Vanguard Russell 2000 ETF",
+        "assetClass":"Equity",
+        "AUM":11828153000.0,
+        "price":93.98,
+        "change":-1.04,
+        "volume":1760065.0,
+        "holdings":2004
+    },
+    {
+        "Symbol":"NOBL",
+        "Name":"ProShares S&P 500 Dividend Aristocrats ETF",
+        "assetClass":"Equity",
+        "AUM":11658249000.0,
+        "price":105.08,
+        "change":-1.04,
+        "volume":533358.0,
+        "holdings":70
+    },
+    {
+        "Symbol":"HDV",
+        "Name":"iShares Core High Dividend ETF",
+        "assetClass":"Equity",
+        "AUM":11557399000.0,
+        "price":122.59,
+        "change":-0.87,
+        "volume":952608.0,
+        "holdings":82
+    },
+    {
+        "Symbol":"SPMO",
+        "Name":"Invesco S&P 500 Momentum ETF",
+        "assetClass":"Equity",
+        "AUM":11534686000.0,
+        "price":116.24,
+        "change":-0.23,
+        "volume":1270534.0,
+        "holdings":101
+    },
+    {
+        "Symbol":"AVDV",
+        "Name":"Avantis International Small Cap Value ETF",
+        "assetClass":"Equity",
+        "AUM":11508242000.0,
+        "price":85.58,
+        "change":-0.67,
+        "volume":398566.0,
+        "holdings":1455
+    },
+    {
+        "Symbol":"SOXL",
+        "Name":"Direxion Daily Semiconductor Bull 3x Shares",
+        "assetClass":"Equity",
+        "AUM":11282944000.0,
+        "price":27.3,
+        "change":-0.55,
+        "volume":54514100.0,
+        "holdings":45
+    },
+    {
+        "Symbol":"IWN",
+        "Name":"iShares Russell 2000 Value ETF",
+        "assetClass":"Equity",
+        "AUM":11243580000.0,
+        "price":172.1,
+        "change":-0.81,
+        "volume":874404.0,
+        "holdings":1427
+    },
+    {
+        "Symbol":"DFAT",
+        "Name":"Dimensional U.S. Targeted Value ETF",
+        "assetClass":"Equity",
+        "AUM":11225824000.0,
+        "price":58.35,
+        "change":-0.68,
+        "volume":263146.0,
+        "holdings":1493
+    },
+    {
+        "Symbol":"DFAI",
+        "Name":"Dimensional International Core Equity Market ETF",
+        "assetClass":"Equity",
+        "AUM":11206431000.0,
+        "price":35.77,
+        "change":-1.22,
+        "volume":850264.0,
+        "holdings":3834
+    },
+    {
+        "Symbol":"ESGV",
+        "Name":"Vanguard ESG U.S. Stock ETF",
+        "assetClass":"Equity",
+        "AUM":10965399000.0,
+        "price":114.11,
+        "change":-0.47,
+        "volume":111133.0,
+        "holdings":1331
+    },
+    {
+        "Symbol":"SPTM",
+        "Name":"SPDR Portfolio S&P 1500 Composite Stock Market ETF",
+        "assetClass":"Equity",
+        "AUM":10821096000.0,
+        "price":77.95,
+        "change":-0.45,
+        "volume":463945.0,
+        "holdings":1517
+    },
+    {
+        "Symbol":"DFAS",
+        "Name":"Dimensional U.S. Small Cap ETF",
+        "assetClass":"Equity",
+        "AUM":10811366000.0,
+        "price":68.01,
+        "change":-0.73,
+        "volume":326943.0,
+        "holdings":2075
+    },
+    {
+        "Symbol":"SCHE",
+        "Name":"Schwab Emerging Markets Equity ETF",
+        "assetClass":"Equity",
+        "AUM":10673300000.0,
+        "price":31.75,
+        "change":-0.47,
+        "volume":1675237.0,
+        "holdings":2114
+    },
+    {
+        "Symbol":"SCZ",
+        "Name":"iShares MSCI EAFE Small-Cap ETF",
+        "assetClass":"Equity",
+        "AUM":10651690000.0,
+        "price":75.85,
+        "change":-0.95,
+        "volume":482369.0,
+        "holdings":2025
+    },
+    {
+        "Symbol":"AMLP",
+        "Name":"Alerian MLP ETF",
+        "assetClass":"Equity",
+        "AUM":10561845000.0,
+        "price":48.0,
+        "change":-0.56,
+        "volume":989583.0,
+        "holdings":15
+    },
+    {
+        "Symbol":"CIBR",
+        "Name":"First Trust NASDAQ Cybersecurity ETF",
+        "assetClass":"Equity",
+        "AUM":10269434000.0,
+        "price":72.15,
+        "change":-0.59,
+        "volume":585859.0,
+        "holdings":36
+    },
+    {
+        "Symbol":"DFIC",
+        "Name":"Dimensional International Core Equity 2 ETF",
+        "assetClass":"Equity",
+        "AUM":10203905000.0,
+        "price":32.31,
+        "change":-1.21,
+        "volume":751799.0,
+        "holdings":4115
+    },
+    {
+        "Symbol":"XLG",
+        "Name":"Invesco S&P 500 Top 50 ETF",
+        "assetClass":"Equity",
+        "AUM":10030959000.0,
+        "price":54.72,
+        "change":-0.16,
+        "volume":1034969.0,
+        "holdings":54
+    },
+    {
+        "Symbol":"ESGD",
+        "Name":"iShares ESG Aware MSCI EAFE ETF",
+        "assetClass":"Equity",
+        "AUM":9926355000.0,
+        "price":91.39,
+        "change":-1.33,
+        "volume":170368.0,
+        "holdings":386
+    },
+    {
+        "Symbol":"MGV",
+        "Name":"Vanguard Mega Cap Value ETF",
+        "assetClass":"Equity",
+        "AUM":9830309000.0,
+        "price":134.06,
+        "change":-0.77,
+        "volume":189775.0,
+        "holdings":127
+    },
+    {
+        "Symbol":"INDA",
+        "Name":"iShares MSCI India ETF",
+        "assetClass":"Equity",
+        "AUM":9651272000.0,
+        "price":53.23,
+        "change":-0.65,
+        "volume":3964719.0,
+        "holdings":180
+    },
+    {
+        "Symbol":"VSS",
+        "Name":"Vanguard FTSE All-World ex-US Small-Cap ETF",
+        "assetClass":"Equity",
+        "AUM":9572519000.0,
+        "price":139.89,
+        "change":-0.57,
+        "volume":437095.0,
+        "holdings":4879
+    },
+    {
+        "Symbol":"IGV",
+        "Name":"iShares Expanded Tech-Software Sector ETF",
+        "assetClass":"Equity",
+        "AUM":9570604000.0,
+        "price":106.69,
+        "change":-0.72,
+        "volume":2599329.0,
+        "holdings":120
+    },
+    {
+        "Symbol":"AVUS",
+        "Name":"Avantis U.S. Equity ETF",
+        "assetClass":"Equity",
+        "AUM":9261808000.0,
+        "price":105.55,
+        "change":-0.43,
+        "volume":216723.0,
+        "holdings":1921
+    },
+    {
+        "Symbol":"PAVE",
+        "Name":"Global X U.S. Infrastructure Development ETF",
+        "assetClass":"Equity",
+        "AUM":9231267000.0,
+        "price":46.53,
+        "change":-0.75,
+        "volume":784785.0,
+        "holdings":101
+    },
+    {
+        "Symbol":"DFAX",
+        "Name":"Dimensional World ex U.S. Core Equity 2 ETF",
+        "assetClass":"Equity",
+        "AUM":9180001000.0,
+        "price":30.69,
+        "change":-0.97,
+        "volume":325458.0,
+        "holdings":10321
+    },
+    {
+        "Symbol":"DUHP",
+        "Name":"Dimensional US High Profitability ETF",
+        "assetClass":"Equity",
+        "AUM":9172572000.0,
+        "price":36.75,
+        "change":-0.7,
+        "volume":827602.0,
+        "holdings":181
+    },
+    {
+        "Symbol":"FVD",
+        "Name":"First Trust Value Line Dividend Index Fund",
+        "assetClass":"Equity",
+        "AUM":9164342000.0,
+        "price":46.3646,
+        "change":-1.06,
+        "volume":351807.0,
+        "holdings":234
+    },
+    {
+        "Symbol":"ITA",
+        "Name":"iShares U.S. Aerospace & Defense ETF",
+        "assetClass":"Equity",
+        "AUM":9034198000.0,
+        "price":195.36,
+        "change":-0.23,
+        "volume":454721.0,
+        "holdings":41
+    },
+    {
+        "Symbol":"DFAU",
+        "Name":"Dimensional US Core Equity Market ETF",
+        "assetClass":"Equity",
+        "AUM":8909192000.0,
+        "price":44.25,
+        "change":-0.45,
+        "volume":709837.0,
+        "holdings":2345
+    },
+    {
+        "Symbol":"IJK",
+        "Name":"iShares S&P Mid-Cap 400 Growth ETF",
+        "assetClass":"Equity",
+        "AUM":8874679000.0,
+        "price":94.25,
+        "change":-0.96,
+        "volume":152868.0,
+        "holdings":250
+    },
+    {
+        "Symbol":"QLD",
+        "Name":"ProShares Ultra QQQ",
+        "assetClass":"Equity",
+        "AUM":8709729000.0,
+        "price":124.39,
+        "change":-0.6,
+        "volume":2303870.0,
+        "holdings":121
+    },
+    {
+        "Symbol":"AVDE",
+        "Name":"Avantis International Equity ETF",
+        "assetClass":"Equity",
+        "AUM":8658854000.0,
+        "price":77.08,
+        "change":-1.2,
+        "volume":505602.0,
+        "holdings":3170
+    },
+    {
+        "Symbol":"SDVY",
+        "Name":"First Trust SMID Cap Rising Dividend Achievers ETF",
+        "assetClass":"Equity",
+        "AUM":8618888000.0,
+        "price":37.85,
+        "change":-0.79,
+        "volume":1054501.0,
+        "holdings":186
+    },
+    {
+        "Symbol":"FNDA",
+        "Name":"Schwab Fundamental U.S. Small Company ETF",
+        "assetClass":"Equity",
+        "AUM":8598517000.0,
+        "price":30.95,
+        "change":-0.77,
+        "volume":1660947.0,
+        "holdings":982
+    },
+    {
+        "Symbol":"FTCS",
+        "Name":"First Trust Capital Strength ETF",
+        "assetClass":"Equity",
+        "AUM":8503496000.0,
+        "price":92.8372,
+        "change":-0.79,
+        "volume":325361.0,
+        "holdings":51
+    },
+    {
+        "Symbol":"VIGI",
+        "Name":"Vanguard International Dividend Appreciation ETF",
+        "assetClass":"Equity",
+        "AUM":8484559400.0,
+        "price":89.38,
+        "change":-1.26,
+        "volume":205283.0,
+        "holdings":365
+    },
+    {
+        "Symbol":"IGM",
+        "Name":"iShares Expanded Tech Sector ETF",
+        "assetClass":"Equity",
+        "AUM":8451520500.0,
+        "price":116.65,
+        "change":-0.05,
+        "volume":526085.0,
+        "holdings":287
+    },
+    {
+        "Symbol":"BBCA",
+        "Name":"JPMorgan BetaBuilders Canada ETF",
+        "assetClass":"Equity",
+        "AUM":8410871300.0,
+        "price":82.91,
+        "change":-0.87,
+        "volume":147097.0,
+        "holdings":78
+    },
+    {
+        "Symbol":"JIRE",
+        "Name":"JPMorgan International Research Enhanced Equity ETF",
+        "assetClass":"Equity",
+        "AUM":8341347300.0,
+        "price":72.54,
+        "change":-1.4,
+        "volume":175579.0,
+        "holdings":226
+    },
+    {
+        "Symbol":"ONEQ",
+        "Name":"Fidelity Nasdaq Composite Index ETF",
+        "assetClass":"Equity",
+        "AUM":8335492600.0,
+        "price":84.49,
+        "change":-0.24,
+        "volume":133065.0,
+        "holdings":1024
+    },
+    {
+        "Symbol":"KWEB",
+        "Name":"KraneShares CSI China Internet ETF",
+        "assetClass":"Equity",
+        "AUM":8247059000.0,
+        "price":38.51,
+        "change":0.34,
+        "volume":19221479.0,
+        "holdings":29
+    },
+    {
+        "Symbol":"SCHH",
+        "Name":"Schwab U.S. REIT ETF",
+        "assetClass":"Equity",
+        "AUM":8216010000.0,
+        "price":21.44,
+        "change":-0.69,
+        "volume":6452352.0,
+        "holdings":125
+    },
+    {
+        "Symbol":"SPLV",
+        "Name":"Invesco S&P 500 Low Volatility ETF",
+        "assetClass":"Equity",
+        "AUM":8122811000.0,
+        "price":73.58,
+        "change":-1.13,
+        "volume":4556443.0,
+        "holdings":103
+    },
+    {
+        "Symbol":"IGF",
+        "Name":"iShares Global Infrastructure ETF",
+        "assetClass":"Equity",
+        "AUM":8103066600.0,
+        "price":60.65,
+        "change":-1.27,
+        "volume":579336.0,
+        "holdings":95
+    },
+    {
+        "Symbol":"QYLD",
+        "Name":"Global X NASDAQ 100 Covered Call ETF",
+        "assetClass":"Equity",
+        "AUM":8066012000.0,
+        "price":16.63,
+        "change":-0.12,
+        "volume":5014748.0,
+        "holdings":103
+    },
+    {
+        "Symbol":"DBEF",
+        "Name":"Xtrackers MSCI EAFE Hedged Equity ETF",
+        "assetClass":"Equity",
+        "AUM":8038675000.0,
+        "price":45.95,
+        "change":-0.45,
+        "volume":551993.0,
+        "holdings":757
+    },
+    {
+        "Symbol":"AVLV",
+        "Name":"Avantis U.S. Large Cap Value ETF",
+        "assetClass":"Equity",
+        "AUM":8024893400.0,
+        "price":71.36,
+        "change":-0.43,
+        "volume":243440.0,
+        "holdings":305
+    },
+    {
+        "Symbol":"EZU",
+        "Name":"iShares MSCI Eurozone ETF",
+        "assetClass":"Equity",
+        "AUM":7966156000.0,
+        "price":60.45,
+        "change":-1.71,
+        "volume":1085440.0,
+        "holdings":226
+    },
+    {
+        "Symbol":"PRF",
+        "Name":"Invesco RAFI US 1000 ETF",
+        "assetClass":"Equity",
+        "AUM":7959991300.0,
+        "price":44.0,
+        "change":-0.54,
+        "volume":261520.0,
+        "holdings":1090
+    },
+    {
+        "Symbol":"PBUS",
+        "Name":"Invesco MSCI USA ETF",
+        "assetClass":"Equity",
+        "AUM":7924614000.0,
+        "price":64.61,
+        "change":-0.45,
+        "volume":356020.0,
+        "holdings":547
+    },
+    {
+        "Symbol":"IJJ",
+        "Name":"iShares S&P Mid-Cap 400 Value ETF",
+        "assetClass":"Equity",
+        "AUM":7836134400.0,
+        "price":129.83,
+        "change":-0.66,
+        "volume":104528.0,
+        "holdings":299
+    },
+    {
+        "Symbol":"VPL",
+        "Name":"Vanguard FTSE Pacific ETF",
+        "assetClass":"Equity",
+        "AUM":7720373000.0,
+        "price":86.35,
+        "change":-1.07,
+        "volume":324913.0,
+        "holdings":2395
+    },
+    {
+        "Symbol":"MCHI",
+        "Name":"iShares MSCI China ETF",
+        "assetClass":"Equity",
+        "AUM":7659706000.0,
+        "price":61.54,
+        "change":-0.05,
+        "volume":2746760.0,
+        "holdings":560
+    },
+    {
+        "Symbol":"MGC",
+        "Name":"Vanguard Mega Cap ETF",
+        "assetClass":"Equity",
+        "AUM":7631388700.0,
+        "price":234.05,
+        "change":-0.34,
+        "volume":57807.0,
+        "holdings":188
+    },
+    {
+        "Symbol":"VDC",
+        "Name":"Vanguard Consumer Staples ETF",
+        "assetClass":"Equity",
+        "AUM":7628275000.0,
+        "price":219.28,
+        "change":-1.53,
+        "volume":79020.0,
+        "holdings":112
+    },
+    {
+        "Symbol":"XLRE",
+        "Name":"Real Estate Select Sector SPDR Fund",
+        "assetClass":"Equity",
+        "AUM":7533281000.0,
+        "price":42.13,
+        "change":-0.5,
+        "volume":6213014.0,
+        "holdings":34
+    },
+    {
+        "Symbol":"VPU",
+        "Name":"Vanguard Utilities ETF",
+        "assetClass":"Equity",
+        "AUM":7482720000.0,
+        "price":184.11,
+        "change":-1.1,
+        "volume":177613.0,
+        "holdings":72
+    },
+    {
+        "Symbol":"FNDE",
+        "Name":"Schwab Fundamental Emerging Markets Equity ETF",
+        "assetClass":"Equity",
+        "AUM":7298280000.0,
+        "price":34.71,
+        "change":-0.32,
+        "volume":1432023.0,
+        "holdings":408
+    },
+    {
+        "Symbol":"BUFR",
+        "Name":"FT Vest Laddered Buffer ETF",
+        "assetClass":"Equity",
+        "AUM":7222729000.0,
+        "price":32.72,
+        "change":-0.2,
+        "volume":801440.0,
+        "holdings":13
+    },
+    {
+        "Symbol":"JGLO",
+        "Name":"JPMorgan Global Select Equity ETF Global Select Equity ETF",
+        "assetClass":"Equity",
+        "AUM":7189504000.0,
+        "price":66.7,
+        "change":-0.74,
+        "volume":109982.0,
+        "holdings":89
+    },
+    {
+        "Symbol":"JQUA",
+        "Name":"JPMorgan U.S. Quality Factor ETF",
+        "assetClass":"Equity",
+        "AUM":7091388000.0,
+        "price":61.44,
+        "change":-0.79,
+        "volume":567025.0,
+        "holdings":278
+    },
+    {
+        "Symbol":"SPYD",
+        "Name":"SPDR Portfolio S&P 500 High Dividend ETF",
+        "assetClass":"Equity",
+        "AUM":7085596700.0,
+        "price":44.71,
+        "change":-0.75,
+        "volume":1188830.0,
+        "holdings":83
+    },
+    {
+        "Symbol":"ARKK",
+        "Name":"ARK Innovation ETF",
+        "assetClass":"Equity",
+        "AUM":7075818500.0,
+        "price":75.66,
+        "change":-1.12,
+        "volume":9572649.0,
+        "holdings":45
+    },
+    {
+        "Symbol":"FDN",
+        "Name":"First Trust Dow Jones Internet Index Fund",
+        "assetClass":"Equity",
+        "AUM":7070105000.0,
+        "price":272.7,
+        "change":0.01,
+        "volume":207899.0,
+        "holdings":42
+    },
+    {
+        "Symbol":"VDE",
+        "Name":"Vanguard Energy ETF",
+        "assetClass":"Equity",
+        "AUM":7044040700.0,
+        "price":124.17,
+        "change":0.32,
+        "volume":577922.0,
+        "holdings":115
+    },
+    {
+        "Symbol":"SSO",
+        "Name":"ProShares Ultra S&P 500",
+        "assetClass":"Equity",
+        "AUM":6984614400.0,
+        "price":104.55,
+        "change":-0.87,
+        "volume":1539319.0,
+        "holdings":520
+    },
+    {
+        "Symbol":"VLUE",
+        "Name":"iShares MSCI USA Value Factor ETF",
+        "assetClass":"Equity",
+        "AUM":6975693300.0,
+        "price":118.94,
+        "change":-0.41,
+        "volume":404726.0,
+        "holdings":154
+    },
+    {
+        "Symbol":"CGGO",
+        "Name":"Capital Group Global Growth Equity ETF",
+        "assetClass":"Equity",
+        "AUM":6938499000.0,
+        "price":32.71,
+        "change":-0.61,
+        "volume":767376.0,
+        "holdings":112
+    },
+    {
+        "Symbol":"IOO",
+        "Name":"iShares Global 100 ETF",
+        "assetClass":"Equity",
+        "AUM":6924119000.0,
+        "price":114.4,
+        "change":-0.32,
+        "volume":75654.0,
+        "holdings":117
+    },
+    {
+        "Symbol":"JGRO",
+        "Name":"JPMorgan Active Growth ETF",
+        "assetClass":"Equity",
+        "AUM":6888835000.0,
+        "price":88.84,
+        "change":-0.24,
+        "volume":379313.0,
+        "holdings":110
+    },
+    {
+        "Symbol":"IEUR",
+        "Name":"iShares Core MSCI Europe ETF",
+        "assetClass":"Equity",
+        "AUM":6885380600.0,
+        "price":67.22,
+        "change":-1.42,
+        "volume":475904.0,
+        "holdings":1017
+    },
+    {
+        "Symbol":"CGUS",
+        "Name":"Capital Group Core Equity ETF",
+        "assetClass":"Equity",
+        "AUM":6874559500.0,
+        "price":38.4,
+        "change":-0.49,
+        "volume":696376.0,
+        "holdings":74
+    },
+    {
+        "Symbol":"ACWX",
+        "Name":"iShares MSCI ACWI ex U.S. ETF",
+        "assetClass":"Equity",
+        "AUM":6617339400.0,
+        "price":63.03,
+        "change":-1.02,
+        "volume":698751.0,
+        "holdings":1767
+    },
+    {
+        "Symbol":"HEFA",
+        "Name":"iShares Currency Hedged MSCI EAFE ETF",
+        "assetClass":"Equity",
+        "AUM":6599983000.0,
+        "price":39.23,
+        "change":-0.68,
+        "volume":617993.0,
+        "holdings":39
+    },
+    {
+        "Symbol":"FDVV",
+        "Name":"Fidelity High Dividend ETF",
+        "assetClass":"Equity",
+        "AUM":6586492400.0,
+        "price":55.06,
+        "change":-0.43,
+        "volume":1020423.0,
+        "holdings":121
+    },
+    {
+        "Symbol":"FXI",
+        "Name":"iShares China Large-Cap ETF",
+        "assetClass":"Equity",
+        "AUM":6555600000.0,
+        "price":39.14,
+        "change":-0.25,
+        "volume":31695213.0,
+        "holdings":58
+    },
+    {
+        "Symbol":"VONE",
+        "Name":"Vanguard Russell 1000 ETF",
+        "assetClass":"Equity",
+        "AUM":6550376000.0,
+        "price":292.01,
+        "change":-0.46,
+        "volume":45378.0,
+        "holdings":1020
+    },
+    {
+        "Symbol":"DFAE",
+        "Name":"Dimensional Emerging Core Equity Market ETF",
+        "assetClass":"Equity",
+        "AUM":6355108400.0,
+        "price":30.27,
+        "change":-0.49,
+        "volume":404959.0,
+        "holdings":6207
+    },
+    {
+        "Symbol":"IJS",
+        "Name":"iShares S&P Small-Cap 600 Value ETF",
+        "assetClass":"Equity",
+        "AUM":6338772000.0,
+        "price":108.9,
+        "change":-0.74,
+        "volume":197205.0,
+        "holdings":466
+    },
+    {
+        "Symbol":"VCR",
+        "Name":"Vanguard Consumer Discretionary ETF",
+        "assetClass":"Equity",
+        "AUM":6196864500.0,
+        "price":387.25,
+        "change":-0.21,
+        "volume":30227.0,
+        "holdings":297
+    },
+    {
+        "Symbol":"EWT",
+        "Name":"iShares MSCI Taiwan ETF",
+        "assetClass":"Equity",
+        "AUM":6137940500.0,
+        "price":59.26,
+        "change":-0.67,
+        "volume":2462223.0,
+        "holdings":95
+    },
+    {
+        "Symbol":"RWL",
+        "Name":"Invesco S&P 500 Revenue ETF",
+        "assetClass":"Equity",
+        "AUM":6133821000.0,
+        "price":107.38,
+        "change":-0.55,
+        "volume":289491.0,
+        "holdings":502
+    },
+    {
+        "Symbol":"VIS",
+        "Name":"Vanguard Industrials ETF",
+        "assetClass":"Equity",
+        "AUM":6129467000.0,
+        "price":290.94,
+        "change":-0.91,
+        "volume":49830.0,
+        "holdings":393
+    },
+    {
+        "Symbol":"PPA",
+        "Name":"Invesco Aerospace & Defense ETF",
+        "assetClass":"Equity",
+        "AUM":6117130000.0,
+        "price":146.3,
+        "change":-0.27,
+        "volume":189242.0,
+        "holdings":57
+    },
+    {
+        "Symbol":"GDXJ",
+        "Name":"VanEck Junior Gold Miners ETF",
+        "assetClass":"Equity",
+        "AUM":6108666000.0,
+        "price":76.0,
+        "change":-0.35,
+        "volume":3819355.0,
+        "holdings":87
+    },
+    {
+        "Symbol":"IJT",
+        "Name":"iShares S&P Small-Cap 600 Growth ETF",
+        "assetClass":"Equity",
+        "AUM":6090810000.0,
+        "price":140.16,
+        "change":-1.17,
+        "volume":69811.0,
+        "holdings":348
+    },
+    {
+        "Symbol":"BBIN",
+        "Name":"JPMorgan BetaBuilders International Equity ETF",
+        "assetClass":"Equity",
+        "AUM":5944224000.0,
+        "price":69.34,
+        "change":-1.58,
+        "volume":55607.0,
+        "holdings":704
+    },
+    {
+        "Symbol":"DFEM",
+        "Name":"Dimensional Emerging Markets Core Equity 2 ETF",
+        "assetClass":"Equity",
+        "AUM":5892754000.0,
+        "price":31.08,
+        "change":-0.42,
+        "volume":482406.0,
+        "holdings":6575
+    },
+    {
+        "Symbol":"IDV",
+        "Name":"iShares International Select Dividend ETF",
+        "assetClass":"Equity",
+        "AUM":5781495300.0,
+        "price":36.78,
+        "change":-1.34,
+        "volume":589371.0,
+        "holdings":130
+    },
+    {
+        "Symbol":"TSLL",
+        "Name":"Direxion Daily TSLA Bull 2X Shares",
+        "assetClass":"Equity",
+        "AUM":5748077000.0,
+        "price":13.28,
+        "change":3.75,
+        "volume":130780210.0,
+        "holdings":15
+    },
+    {
+        "Symbol":"FDL",
+        "Name":"First Trust Morningstar Dividend Leaders Index Fund",
+        "assetClass":"Equity",
+        "AUM":5745693000.0,
+        "price":44.25,
+        "change":-0.76,
+        "volume":1048452.0,
+        "holdings":101
+    },
+    {
+        "Symbol":"IBB",
+        "Name":"iShares Biotechnology ETF",
+        "assetClass":"Equity",
+        "AUM":5668286500.0,
+        "price":137.07,
+        "change":-1.98,
+        "volume":1572259.0,
+        "holdings":257
+    },
+    {
+        "Symbol":"IXN",
+        "Name":"iShares Global Tech ETF",
+        "assetClass":"Equity",
+        "AUM":5655693300.0,
+        "price":95.78,
+        "change":-0.06,
+        "volume":149531.0,
+        "holdings":131
+    },
+    {
+        "Symbol":"VOOV",
+        "Name":"Vanguard S&P 500 Value ETF",
+        "assetClass":"Equity",
+        "AUM":5571950600.0,
+        "price":195.67,
+        "change":-0.73,
+        "volume":47872.0,
+        "holdings":401
+    },
+    {
+        "Symbol":"URTH",
+        "Name":"iShares MSCI World ETF",
+        "assetClass":"Equity",
+        "AUM":5544137000.0,
+        "price":175.49,
+        "change":-0.61,
+        "volume":274912.0,
+        "holdings":1347
+    },
+    {
+        "Symbol":"THRO",
+        "Name":"iShares U.S. Thematic Rotation Active ETF",
+        "assetClass":"Equity",
+        "AUM":5454541300.0,
+        "price":36.58,
+        "change":-0.46,
+        "volume":734133.0,
+        "holdings":282
+    },
+    {
+        "Symbol":"EFAV",
+        "Name":"iShares MSCI EAFE Min Vol Factor ETF",
+        "assetClass":"Equity",
+        "AUM":5436952600.0,
+        "price":85.2,
+        "change":-1.33,
+        "volume":234517.0,
+        "holdings":255
+    },
+    {
+        "Symbol":"BBAX",
+        "Name":"JPMorgan BetaBuilders Developed Asia Pacific ex-Japan ETF",
+        "assetClass":"Equity",
+        "AUM":5421043000.0,
+        "price":56.6,
+        "change":-1.29,
+        "volume":123237.0,
+        "holdings":109
+    },
+    {
+        "Symbol":"VOX",
+        "Name":"Vanguard Communication Services ETF",
+        "assetClass":"Equity",
+        "AUM":5389055000.0,
+        "price":179.14,
+        "change":0.35,
+        "volume":153214.0,
+        "holdings":123
+    },
+    {
+        "Symbol":"TCAF",
+        "Name":"T. Rowe Price Capital Appreciation Equity ETF",
+        "assetClass":"Equity",
+        "AUM":5351584000.0,
+        "price":36.75,
+        "change":-0.78,
+        "volume":695295.0,
+        "holdings":91
+    },
+    {
+        "Symbol":"XLB",
+        "Name":"Materials Select Sector SPDR Fund",
+        "assetClass":"Equity",
+        "AUM":5350582000.0,
+        "price":91.67,
+        "change":-0.55,
+        "volume":6262143.0,
+        "holdings":29
+    },
+    {
+        "Symbol":"BBUS",
+        "Name":"JPMorgan BetaBuilders U.S. Equity ETF",
+        "assetClass":"Equity",
+        "AUM":5268832000.0,
+        "price":116.3,
+        "change":-0.45,
+        "volume":118960.0,
+        "holdings":524
+    },
+    {
+        "Symbol":"DLN",
+        "Name":"WisdomTree U.S. LargeCap Dividend Fund",
+        "assetClass":"Equity",
+        "AUM":5235535400.0,
+        "price":85.19,
+        "change":-0.64,
+        "volume":109599.0,
+        "holdings":305
+    },
+    {
+        "Symbol":"SPXL",
+        "Name":"Direxion Daily S&P 500 Bull 3x Shares",
+        "assetClass":"Equity",
+        "AUM":5227828700.0,
+        "price":191.17,
+        "change":-1.25,
+        "volume":1896097.0,
+        "holdings":517
+    },
+    {
+        "Symbol":"EWY",
+        "Name":"iShares MSCI South Korea ETF",
+        "assetClass":"Equity",
+        "AUM":5192960500.0,
+        "price":72.73,
+        "change":-1.06,
+        "volume":3069870.0,
+        "holdings":88
+    },
+    {
+        "Symbol":"ESGE",
+        "Name":"iShares ESG Aware MSCI EM ETF",
+        "assetClass":"Equity",
+        "AUM":5173548500.0,
+        "price":40.87,
+        "change":-0.58,
+        "volume":473553.0,
+        "holdings":353
+    },
+    {
+        "Symbol":"EWZ",
+        "Name":"iShares MSCI Brazil ETF",
+        "assetClass":"Equity",
+        "AUM":5149678000.0,
+        "price":28.74,
+        "change":0.45,
+        "volume":25233247.0,
+        "holdings":50
+    },
+    {
+        "Symbol":"XBI",
+        "Name":"SPDR S&P BIOTECH ETF",
+        "assetClass":"Equity",
+        "AUM":5115933700.0,
+        "price":88.79,
+        "change":-2.34,
+        "volume":8510004.0,
+        "holdings":129
+    },
+    {
+        "Symbol":"DFSV",
+        "Name":"Dimensional US Small Cap Value ETF",
+        "assetClass":"Equity",
+        "AUM":5061977600.0,
+        "price":32.09,
+        "change":-0.56,
+        "volume":931499.0,
+        "holdings":1024
+    },
+    {
+        "Symbol":"VSGX",
+        "Name":"Vanguard ESG International Stock ETF",
+        "assetClass":"Equity",
+        "AUM":4996628000.0,
+        "price":67.79,
+        "change":-1.22,
+        "volume":226196.0,
+        "holdings":6490
+    },
+    {
+        "Symbol":"XMHQ",
+        "Name":"Invesco S&P MidCap Quality ETF",
+        "assetClass":"Equity",
+        "AUM":4950988300.0,
+        "price":104.14,
+        "change":-0.67,
+        "volume":182504.0,
+        "holdings":82
+    },
+    {
+        "Symbol":"DIVO",
+        "Name":"Amplify CWP Enhanced Dividend Income ETF",
+        "assetClass":"Equity",
+        "AUM":4946656000.0,
+        "price":43.53,
+        "change":-0.41,
+        "volume":684351.0,
+        "holdings":33
+    },
+    {
+        "Symbol":"OMFL",
+        "Name":"Invesco Russell 1000 Dynamic Multifactor ETF",
+        "assetClass":"Equity",
+        "AUM":4939956000.0,
+        "price":59.03,
+        "change":-0.56,
+        "volume":166615.0,
+        "holdings":581
+    },
+    {
+        "Symbol":"AIRR",
+        "Name":"First Trust RBA American Industrial Renaissance ETF",
+        "assetClass":"Equity",
+        "AUM":4912090600.0,
+        "price":91.49,
+        "change":-0.55,
+        "volume":567015.0,
+        "holdings":54
+    },
+    {
+        "Symbol":"FELC",
+        "Name":"Fidelity Enhanced Large Cap Core ETF",
+        "assetClass":"Equity",
+        "AUM":4906697000.0,
+        "price":35.87,
+        "change":-0.36,
+        "volume":768349.0,
+        "holdings":204
+    },
+    {
+        "Symbol":"GUNR",
+        "Name":"FlexShares Morningstar Global Upstream Natural Resources Index Fund",
+        "assetClass":"Equity",
+        "AUM":4893282000.0,
+        "price":42.58,
+        "change":-0.05,
+        "volume":226061.0,
+        "holdings":166
+    },
+    {
+        "Symbol":"SPYI",
+        "Name":"NEOS S&P 500 High Income ETF",
+        "assetClass":"Equity",
+        "AUM":4884291600.0,
+        "price":51.27,
+        "change":-0.23,
+        "volume":1417624.0,
+        "holdings":510
+    },
+    {
+        "Symbol":"MSTY",
+        "Name":"YieldMax MSTR Option Income Strategy ETF",
+        "assetClass":"Equity",
+        "AUM":4812646400.0,
+        "price":16.93,
+        "change":-3.53,
+        "volume":8784697.0,
+        "holdings":24
+    },
+    {
+        "Symbol":"DSI",
+        "Name":"iShares ESG MSCI KLD 400 ETF",
+        "assetClass":"Equity",
+        "AUM":4772836400.0,
+        "price":121.53,
+        "change":-0.34,
+        "volume":118437.0,
+        "holdings":406
+    },
+    {
+        "Symbol":"SCHC",
+        "Name":"Schwab International Small-Cap Equity ETF",
+        "assetClass":"Equity",
+        "AUM":4722889000.0,
+        "price":44.21,
+        "change":-0.76,
+        "volume":390538.0,
+        "holdings":2149
+    },
+    {
+        "Symbol":"EEMV",
+        "Name":"iShares MSCI Emerging Markets Min Vol Factor ETF",
+        "assetClass":"Equity",
+        "AUM":4626316300.0,
+        "price":63.43,
+        "change":-0.69,
+        "volume":212119.0,
+        "holdings":366
+    },
+    {
+        "Symbol":"FEZ",
+        "Name":"SPDR EURO STOXX 50 ETF",
+        "assetClass":"Equity",
+        "AUM":4596241400.0,
+        "price":60.21,
+        "change":-1.89,
+        "volume":1042974.0,
+        "holdings":55
+    },
+    {
+        "Symbol":"KBWB",
+        "Name":"Invesco KBW Bank ETF",
+        "assetClass":"Equity",
+        "AUM":4543619600.0,
+        "price":76.05,
+        "change":-0.2,
+        "volume":3085061.0,
+        "holdings":29
+    },
+    {
+        "Symbol":"FBCG",
+        "Name":"Fidelity Blue Chip Growth ETF",
+        "assetClass":"Equity",
+        "AUM":4526559700.0,
+        "price":50.91,
+        "change":-0.33,
+        "volume":370931.0,
+        "holdings":194
+    },
+    {
+        "Symbol":"EUFN",
+        "Name":"iShares MSCI Europe Financials ETF",
+        "assetClass":"Equity",
+        "AUM":4458526000.0,
+        "price":34.19,
+        "change":-1.58,
+        "volume":771770.0,
+        "holdings":101
+    },
+    {
+        "Symbol":"SCHK",
+        "Name":"Schwab 1000 Index ETF",
+        "assetClass":"Equity",
+        "AUM":4451832000.0,
+        "price":31.03,
+        "change":-0.42,
+        "volume":2155467.0,
+        "holdings":982
+    },
+    {
+        "Symbol":"VFLO",
+        "Name":"VictoryShares Free Cash Flow ETF",
+        "assetClass":"Equity",
+        "AUM":4428831000.0,
+        "price":36.855,
+        "change":-0.36,
+        "volume":613196.0,
+        "holdings":51
+    },
+    {
+        "Symbol":"AIQ",
+        "Name":"Global X Artificial Intelligence & Technology ETF",
+        "assetClass":"Equity",
+        "AUM":4420449000.0,
+        "price":44.77,
+        "change":-0.38,
+        "volume":725246.0,
+        "holdings":93
+    },
+    {
+        "Symbol":"DIHP",
+        "Name":"Dimensional International High Profitability ETF",
+        "assetClass":"Equity",
+        "AUM":4378873000.0,
+        "price":29.99,
+        "change":-1.33,
+        "volume":262286.0,
+        "holdings":514
+    },
+    {
+        "Symbol":"IHI",
+        "Name":"iShares U.S. Medical Devices ETF",
+        "assetClass":"Equity",
+        "AUM":4306710000.0,
+        "price":62.02,
+        "change":-1.35,
+        "volume":448923.0,
+        "holdings":52
+    },
+    {
+        "Symbol":"UPRO",
+        "Name":"ProShares UltraPro S&P500",
+        "assetClass":"Equity",
+        "AUM":4286347800.0,
+        "price":100.67,
+        "change":-1.28,
+        "volume":3364290.0,
+        "holdings":520
+    },
+    {
+        "Symbol":"JHMM",
+        "Name":"John Hancock Multifactor Mid Cap ETF",
+        "assetClass":"Equity",
+        "AUM":4230140200.0,
+        "price":63.75,
+        "change":-0.72,
+        "volume":173078.0,
+        "holdings":670
+    },
+    {
+        "Symbol":"GSIE",
+        "Name":"Goldman Sachs ActiveBeta International Equity ETF",
+        "assetClass":"Equity",
+        "AUM":4229923000.0,
+        "price":40.78,
+        "change":-1.35,
+        "volume":224119.0,
+        "holdings":643
+    },
+    {
+        "Symbol":"BBEU",
+        "Name":"JPMorgan BetaBuilders Europe ETF",
+        "assetClass":"Equity",
+        "AUM":4193112300.0,
+        "price":68.68,
+        "change":-1.42,
+        "volume":178776.0,
+        "holdings":401
+    },
+    {
+        "Symbol":"XMMO",
+        "Name":"Invesco S&P MidCap Momentum ETF",
+        "assetClass":"Equity",
+        "AUM":4186957600.0,
+        "price":130.95,
+        "change":-0.51,
+        "volume":311265.0,
+        "holdings":79
+    },
+    {
+        "Symbol":"QQQI",
+        "Name":"NEOS Nasdaq 100 High Income ETF",
+        "assetClass":"Equity",
+        "AUM":4181858300.0,
+        "price":52.69,
+        "change":-0.17,
+        "volume":2224407.0,
+        "holdings":107
+    },
+    {
+        "Symbol":"FELG",
+        "Name":"Fidelity Enhanced Large Cap Growth ETF",
+        "assetClass":"Equity",
+        "AUM":4069023500.0,
+        "price":38.91,
+        "change":-0.05,
+        "volume":345373.0,
+        "holdings":109
+    },
+    {
+        "Symbol":"NVDL",
+        "Name":"GraniteShares 2x Long NVDA Daily ETF",
+        "assetClass":"Equity",
+        "AUM":4053025800.0,
+        "price":88.9,
+        "change":2.08,
+        "volume":16265014.0,
+        "holdings":26
+    },
+    {
+        "Symbol":"PVAL",
+        "Name":"Putnam Focused Large Cap Value ETF",
+        "assetClass":"Equity",
+        "AUM":4032567800.0,
+        "price":41.6,
+        "change":-0.55,
+        "volume":530762.0,
+        "holdings":46
+    },
+    {
+        "Symbol":"CALF",
+        "Name":"Pacer US Small Cap Cash Cows ETF",
+        "assetClass":"Equity",
+        "AUM":4021126000.0,
+        "price":43.18,
+        "change":-0.48,
+        "volume":711161.0,
+        "holdings":201
+    },
+    {
+        "Symbol":"DFLV",
+        "Name":"Dimensional US Large Cap Value ETF",
+        "assetClass":"Equity",
+        "AUM":3996343000.0,
+        "price":32.35,
+        "change":-0.58,
+        "volume":555522.0,
+        "holdings":348
+    },
+    {
+        "Symbol":"IYF",
+        "Name":"iShares U.S. Financials ETF",
+        "assetClass":"Equity",
+        "AUM":3958098400.0,
+        "price":124.25,
+        "change":-0.57,
+        "volume":262360.0,
+        "holdings":148
+    },
+    {
+        "Symbol":"FENI",
+        "Name":"Fidelity Enhanced International ETF",
+        "assetClass":"Equity",
+        "AUM":3942247200.0,
+        "price":34.53,
+        "change":-1.06,
+        "volume":593041.0,
+        "holdings":329
+    },
+    {
+        "Symbol":"REET",
+        "Name":"iShares Global REIT ETF",
+        "assetClass":"Equity",
+        "AUM":3916412400.0,
+        "price":25.27,
+        "change":-0.63,
+        "volume":573322.0,
+        "holdings":356
+    },
+    {
+        "Symbol":"XAR",
+        "Name":"SPDR S&P Aerospace & Defense ETF",
+        "assetClass":"Equity",
+        "AUM":3902707000.0,
+        "price":216.2,
+        "change":0.02,
+        "volume":152199.0,
+        "holdings":40
+    },
+    {
+        "Symbol":"JAVA",
+        "Name":"JPMorgan Active Value ETF",
+        "assetClass":"Equity",
+        "AUM":3883763000.0,
+        "price":67.55,
+        "change":-0.59,
+        "volume":257838.0,
+        "holdings":165
+    },
+    {
+        "Symbol":"SLYV",
+        "Name":"SPDR S&P 600 Small Cap Value ETF",
+        "assetClass":"Equity",
+        "AUM":3860006700.0,
+        "price":87.42,
+        "change":-0.66,
+        "volume":707489.0,
+        "holdings":461
+    },
+    {
+        "Symbol":"CGXU",
+        "Name":"Capital Group International Focus Equity ETF",
+        "assetClass":"Equity",
+        "AUM":3853560800.0,
+        "price":28.16,
+        "change":-0.56,
+        "volume":338978.0,
+        "holdings":81
+    },
+    {
+        "Symbol":"KNG",
+        "Name":"FT Vest S&P 500 Dividend Aristocrats Target Income ETF",
+        "assetClass":"Equity",
+        "AUM":3815885800.0,
+        "price":50.25,
+        "change":-0.95,
+        "volume":245399.0,
+        "holdings":140
+    },
+    {
+        "Symbol":"IXJ",
+        "Name":"iShares Global Healthcare ETF",
+        "assetClass":"Equity",
+        "AUM":3815741200.0,
+        "price":87.09,
+        "change":-1.38,
+        "volume":136466.0,
+        "holdings":130
+    },
+    {
+        "Symbol":"URA",
+        "Name":"Global X Uranium ETF",
+        "assetClass":"Equity",
+        "AUM":3792304000.0,
+        "price":39.49,
+        "change":0.13,
+        "volume":2981477.0,
+        "holdings":54
+    },
+    {
+        "Symbol":"BKLC",
+        "Name":"BNY Mellon US Large Cap Core Equity ETF",
+        "assetClass":"Equity",
+        "AUM":3784947500.0,
+        "price":123.22,
+        "change":-0.4,
+        "volume":86633.0,
+        "holdings":507
+    },
+    {
+        "Symbol":"DON",
+        "Name":"WisdomTree U.S. MidCap Dividend Fund",
+        "assetClass":"Equity",
+        "AUM":3751150000.0,
+        "price":52.76,
+        "change":-0.58,
+        "volume":90201.0,
+        "holdings":328
+    },
+    {
+        "Symbol":"DFIS",
+        "Name":"Dimensional International Small Cap ETF",
+        "assetClass":"Equity",
+        "AUM":3747441200.0,
+        "price":31.14,
+        "change":-0.86,
+        "volume":235058.0,
+        "holdings":3432
+    },
+    {
+        "Symbol":"DXJ",
+        "Name":"WisdomTree Japan Hedged Equity Fund",
+        "assetClass":"Equity",
+        "AUM":3720548600.0,
+        "price":125.85,
+        "change":-0.44,
+        "volume":178038.0,
+        "holdings":435
+    },
+    {
+        "Symbol":"IYR",
+        "Name":"iShares U.S. Real Estate ETF",
+        "assetClass":"Equity",
+        "AUM":3691190500.0,
+        "price":97.16,
+        "change":-0.57,
+        "volume":5936031.0,
+        "holdings":69
+    },
+    {
+        "Symbol":"FV",
+        "Name":"First Trust Dorsey Wright Focus 5 ETF",
+        "assetClass":"Equity",
+        "AUM":3660308000.0,
+        "price":61.3224,
+        "change":-0.62,
+        "volume":66134.0,
+        "holdings":6
+    },
+    {
+        "Symbol":"RSPT",
+        "Name":"Invesco S&P 500 Equal Weight Technology ETF",
+        "assetClass":"Equity",
+        "AUM":3614367000.0,
+        "price":41.47,
+        "change":-0.43,
+        "volume":233732.0,
+        "holdings":70
+    },
+    {
+        "Symbol":"SUSA",
+        "Name":"iShares ESG Optimized MSCI USA ETF",
+        "assetClass":"Equity",
+        "AUM":3539928300.0,
+        "price":131.03,
+        "change":-0.49,
+        "volume":30647.0,
+        "holdings":190
+    },
+    {
+        "Symbol":"VNQI",
+        "Name":"Vanguard Global ex-U.S. Real Estate ETF",
+        "assetClass":"Equity",
+        "AUM":3512689400.0,
+        "price":47.4,
+        "change":-0.96,
+        "volume":152851.0,
+        "holdings":746
+    },
+    {
+        "Symbol":"RECS",
+        "Name":"Columbia Research Enhanced Core ETF",
+        "assetClass":"Equity",
+        "AUM":3490190800.0,
+        "price":38.98,
+        "change":-0.23,
+        "volume":468534.0,
+        "holdings":379
+    },
+    {
+        "Symbol":"VTHR",
+        "Name":"Vanguard Russell 3000 ETF",
+        "assetClass":"Equity",
+        "AUM":3479360300.0,
+        "price":284.0265,
+        "change":-0.38,
+        "volume":12207.0,
+        "holdings":2826
+    },
+    {
+        "Symbol":"SLYG",
+        "Name":"SPDR S&P 600 Small Cap Growth ETF",
+        "assetClass":"Equity",
+        "AUM":3448446200.0,
+        "price":93.48,
+        "change":-1.06,
+        "volume":94098.0,
+        "holdings":345
+    },
+    {
+        "Symbol":"KRE",
+        "Name":"SPDR S&P Regional Banking ETF",
+        "assetClass":"Equity",
+        "AUM":3434503200.0,
+        "price":64.49,
+        "change":-0.54,
+        "volume":11776698.0,
+        "holdings":147
+    },
+    {
+        "Symbol":"DISV",
+        "Name":"Dimensional International Small Cap Value ETF",
+        "assetClass":"Equity",
+        "AUM":3421392600.0,
+        "price":34.9,
+        "change":-1.08,
+        "volume":253406.0,
+        "holdings":1527
+    },
+    {
+        "Symbol":"XT",
+        "Name":"iShares Exponential Technologies ETF",
+        "assetClass":"Equity",
+        "AUM":3416914400.0,
+        "price":67.31,
+        "change":-0.75,
+        "volume":113660.0,
+        "holdings":224
+    },
+    {
+        "Symbol":"SHLD",
+        "Name":"Global X Defense Tech ETF",
+        "assetClass":"Equity",
+        "AUM":3396802300.0,
+        "price":61.93,
+        "change":0.13,
+        "volume":502096.0,
+        "holdings":45
+    },
+    {
+        "Symbol":"TDIV",
+        "Name":"First Trust NASDAQ Technology Dividend Index Fund",
+        "assetClass":"Equity",
+        "AUM":3395626000.0,
+        "price":92.1122,
+        "change":-0.05,
+        "volume":57578.0,
+        "holdings":90
+    },
+    {
+        "Symbol":"USMC",
+        "Name":"Principal U.S. Mega-Cap ETF",
+        "assetClass":"Equity",
+        "AUM":3387711500.0,
+        "price":64.73,
+        "change":-0.33,
+        "volume":187787.0,
+        "holdings":28
+    },
+    {
+        "Symbol":"TECL",
+        "Name":"Direxion Daily Technology Bull 3x Shares",
+        "assetClass":"Equity",
+        "AUM":3353006600.0,
+        "price":100.81,
+        "change":-0.72,
+        "volume":585308.0,
+        "holdings":84
+    },
+    {
+        "Symbol":"HELO",
+        "Name":"JPMorgan Hedged Equity Laddered Overlay ETF",
+        "assetClass":"Equity",
+        "AUM":3351656200.0,
+        "price":64.16,
+        "change":-0.02,
+        "volume":606892.0,
+        "holdings":163
+    },
+    {
+        "Symbol":"PTLC",
+        "Name":"Pacer Trendpilot US Large Cap ETF",
+        "assetClass":"Equity",
+        "AUM":3323866000.0,
+        "price":52.74,
+        "change":-0.42,
+        "volume":150433.0,
+        "holdings":503
+    },
+    {
+        "Symbol":"EMLP",
+        "Name":"First Trust North American Energy Infrastructure Fund",
+        "assetClass":"Equity",
+        "AUM":3316468500.0,
+        "price":37.83,
+        "change":-0.63,
+        "volume":218883.0,
+        "holdings":70
+    },
+    {
+        "Symbol":"ACWV",
+        "Name":"iShares MSCI Global Min Vol Factor ETF",
+        "assetClass":"Equity",
+        "AUM":3301773800.0,
+        "price":119.29,
+        "change":-1.09,
+        "volume":199510.0,
+        "holdings":437
+    },
+    {
+        "Symbol":"FMDE",
+        "Name":"Fidelity Enhanced Mid Cap ETF",
+        "assetClass":"Equity",
+        "AUM":3281991400.0,
+        "price":35.68,
+        "change":-0.53,
+        "volume":264349.0,
+        "holdings":354
+    },
+    {
+        "Symbol":"MSLC",
+        "Name":"Morgan Stanley Pathway Large Cap Equity ETF",
+        "assetClass":"Equity",
+        "AUM":3244221700.0,
+        "price":52.85,
+        "change":-0.4,
+        "volume":81890.0,
+        "holdings":1020
+    },
+    {
+        "Symbol":"IMTM",
+        "Name":"iShares MSCI Intl Momentum Factor ETF",
+        "assetClass":"Equity",
+        "AUM":3205136100.0,
+        "price":46.74,
+        "change":-1.35,
+        "volume":221277.0,
+        "holdings":324
+    },
+    {
+        "Symbol":"GNR",
+        "Name":"SPDR S&P Global Natural Resources ETF",
+        "assetClass":"Equity",
+        "AUM":3204330000.0,
+        "price":57.76,
+        "change":0.05,
+        "volume":164490.0,
+        "holdings":115
+    },
+    {
+        "Symbol":"SPHD",
+        "Name":"Invesco S&P 500 High Dividend Low Volatility ETF",
+        "assetClass":"Equity",
+        "AUM":3135649800.0,
+        "price":49.23,
+        "change":-0.95,
+        "volume":1024426.0,
+        "holdings":53
+    },
+    {
+        "Symbol":"LVHI",
+        "Name":"Franklin International Low Volatility High Dividend Index ETF",
+        "assetClass":"Equity",
+        "AUM":3131579400.0,
+        "price":34.91,
+        "change":-0.8,
+        "volume":399567.0,
+        "holdings":184
+    },
+    {
+        "Symbol":"EWC",
+        "Name":"iShares MSCI Canada ETF",
+        "assetClass":"Equity",
+        "AUM":3123502600.0,
+        "price":47.55,
+        "change":-1.0,
+        "volume":1190940.0,
+        "holdings":89
+    },
+    {
+        "Symbol":"CGDG",
+        "Name":"Capital Group Dividend Growers ETF",
+        "assetClass":"Equity",
+        "AUM":3114456300.0,
+        "price":34.06,
+        "change":-0.9,
+        "volume":530438.0,
+        "holdings":102
+    },
+    {
+        "Symbol":"GRID",
+        "Name":"First Trust Nasdaq Clean Edge Smart GRID Infrastructure Index",
+        "assetClass":"Equity",
+        "AUM":3107940400.0,
+        "price":143.0491,
+        "change":-1.05,
+        "volume":283860.0,
+        "holdings":115
+    },
+    {
+        "Symbol":"DEM",
+        "Name":"WisdomTree Emerging Markets High Dividend Fund",
+        "assetClass":"Equity",
+        "AUM":3103177500.0,
+        "price":46.39,
+        "change":-0.64,
+        "volume":146118.0,
+        "holdings":489
+    },
+    {
+        "Symbol":"EAGL",
+        "Name":"Eagle Capital Select Equity ETF",
+        "assetClass":"Equity",
+        "AUM":3072227000.0,
+        "price":30.85,
+        "change":-0.29,
+        "volume":48610.0,
+        "holdings":33
+    },
+    {
+        "Symbol":"XYLD",
+        "Name":"Global X S&P 500 Covered Call ETF",
+        "assetClass":"Equity",
+        "AUM":3057385200.0,
+        "price":38.82,
+        "change":-0.13,
+        "volume":600540.0,
+        "holdings":504
+    },
+    {
+        "Symbol":"ULTY",
+        "Name":"YieldMax Ultra Option Income Strategy ETF",
+        "assetClass":"Equity",
+        "AUM":3055626800.0,
+        "price":5.74,
+        "change":0.0,
+        "volume":25581109.0,
+        "holdings":130
+    },
+    {
+        "Symbol":"USCA",
+        "Name":"Xtrackers MSCI USA Climate Action Equity ETF",
+        "assetClass":"Equity",
+        "AUM":3045119000.0,
+        "price":39.99,
+        "change":-0.35,
+        "volume":184.0,
+        "holdings":279
+    },
+    {
+        "Symbol":"FNDC",
+        "Name":"Schwab Fundamental International Small Equity ETF",
+        "assetClass":"Equity",
+        "AUM":3037150000.0,
+        "price":43.97,
+        "change":-1.17,
+        "volume":118648.0,
+        "holdings":1717
+    },
+    {
+        "Symbol":"USRT",
+        "Name":"iShares Core U.S. REIT ETF",
+        "assetClass":"Equity",
+        "AUM":3010246100.0,
+        "price":57.67,
+        "change":-0.53,
+        "volume":155928.0,
+        "holdings":139
+    },
+    {
+        "Symbol":"EPI",
+        "Name":"WisdomTree India Earnings Fund",
+        "assetClass":"Equity",
+        "AUM":2999624700.0,
+        "price":45.04,
+        "change":-0.77,
+        "volume":468801.0,
+        "holdings":535
+    },
+    {
+        "Symbol":"EWU",
+        "Name":"iShares MSCI United Kingdom ETF",
+        "assetClass":"Equity",
+        "AUM":2961578000.0,
+        "price":41.79,
+        "change":-0.69,
+        "volume":2241904.0,
+        "holdings":87
+    },
+    {
+        "Symbol":"SQQQ",
+        "Name":"ProShares UltraPro Short QQQ",
+        "assetClass":"Equity",
+        "AUM":2932978700.0,
+        "price":17.92,
+        "change":0.96,
+        "volume":66703539.0,
+        "holdings":23
+    },
+    {
+        "Symbol":"ITB",
+        "Name":"iShares U.S. Home Construction ETF",
+        "assetClass":"Equity",
+        "AUM":2925149700.0,
+        "price":111.53,
+        "change":-1.23,
+        "volume":2811396.0,
+        "holdings":50
+    },
+    {
+        "Symbol":"NFRA",
+        "Name":"FlexShares STOXX Global Broad Infrastructure Index Fund",
+        "assetClass":"Equity",
+        "AUM":2923679200.0,
+        "price":62.625,
+        "change":-1.3,
+        "volume":28415.0,
+        "holdings":210
+    },
+    {
+        "Symbol":"VIOO",
+        "Name":"Vanguard S&P Small-Cap 600 ETF",
+        "assetClass":"Equity",
+        "AUM":2922194200.0,
+        "price":108.78,
+        "change":-0.89,
+        "volume":56529.0,
+        "holdings":607
+    },
+    {
+        "Symbol":"IFRA",
+        "Name":"iShares U.S. Infrastructure ETF",
+        "assetClass":"Equity",
+        "AUM":2897648400.0,
+        "price":52.04,
+        "change":-0.8,
+        "volume":123569.0,
+        "holdings":160
+    },
+    {
+        "Symbol":"ILCG",
+        "Name":"iShares Morningstar Growth ETF",
+        "assetClass":"Equity",
+        "AUM":2896556300.0,
+        "price":100.21,
+        "change":-0.21,
+        "volume":111586.0,
+        "holdings":357
+    },
+    {
+        "Symbol":"IMCG",
+        "Name":"iShares Morningstar Mid-Cap Growth ETF",
+        "assetClass":"Equity",
+        "AUM":2844161000.0,
+        "price":81.28,
+        "change":-0.73,
+        "volume":105711.0,
+        "holdings":275
+    },
+    {
+        "Symbol":"SKYY",
+        "Name":"First Trust Cloud Computing ETF",
+        "assetClass":"Equity",
+        "AUM":2843383300.0,
+        "price":121.56,
+        "change":-0.41,
+        "volume":93278.0,
+        "holdings":63
+    },
+    {
+        "Symbol":"AAXJ",
+        "Name":"iShares MSCI All Country Asia ex Japan ETF",
+        "assetClass":"Equity",
+        "AUM":2839539500.0,
+        "price":86.83,
+        "change":-0.4,
+        "volume":453317.0,
+        "holdings":942
+    },
+    {
+        "Symbol":"VAW",
+        "Name":"Vanguard Materials ETF",
+        "assetClass":"Equity",
+        "AUM":2804191000.0,
+        "price":207.04,
+        "change":-0.53,
+        "volume":29756.0,
+        "holdings":112
+    },
+    {
+        "Symbol":"IYH",
+        "Name":"iShares U.S. Healthcare ETF",
+        "assetClass":"Equity",
+        "AUM":2800561700.0,
+        "price":57.38,
+        "change":-1.46,
+        "volume":536076.0,
+        "holdings":106
+    },
+    {
+        "Symbol":"BOTZ",
+        "Name":"Global X Robotics & Artificial Intelligence ETF",
+        "assetClass":"Equity",
+        "AUM":2785431600.0,
+        "price":33.67,
+        "change":-0.41,
+        "volume":438784.0,
+        "holdings":53
+    },
+    {
+        "Symbol":"LRGF",
+        "Name":"iShares U.S. Equity Factor ETF",
+        "assetClass":"Equity",
+        "AUM":2782165000.0,
+        "price":66.58,
+        "change":-0.37,
+        "volume":138446.0,
+        "holdings":290
+    },
+    {
+        "Symbol":"IWX",
+        "Name":"iShares Russell Top 200 Value ETF",
+        "assetClass":"Equity",
+        "AUM":2769461800.0,
+        "price":86.24,
+        "change":-0.7,
+        "volume":55645.0,
+        "holdings":157
+    },
+    {
+        "Symbol":"IVOO",
+        "Name":"Vanguard S&P Mid-Cap 400 ETF",
+        "assetClass":"Equity",
+        "AUM":2740304400.0,
+        "price":109.46,
+        "change":-0.79,
+        "volume":78440.0,
+        "holdings":404
+    },
+    {
+        "Symbol":"SPGP",
+        "Name":"Invesco S&P 500 GARP ETF",
+        "assetClass":"Equity",
+        "AUM":2710165500.0,
+        "price":112.14,
+        "change":-0.68,
+        "volume":79139.0,
+        "holdings":78
+    },
+    {
+        "Symbol":"NUGO",
+        "Name":"Nuveen Growth Opportunities ETF",
+        "assetClass":"Equity",
+        "AUM":2694777300.0,
+        "price":37.56,
+        "change":-0.24,
+        "volume":594.0,
+        "holdings":41
+    },
+    {
+        "Symbol":"DFGR",
+        "Name":"Dimensional Global Real Estate ETF",
+        "assetClass":"Equity",
+        "AUM":2659207700.0,
+        "price":27.28,
+        "change":-0.58,
+        "volume":297452.0,
+        "holdings":450
+    },
+    {
+        "Symbol":"KLMN",
+        "Name":"Invesco MSCI North America Climate ETF",
+        "assetClass":"Equity",
+        "AUM":2638710000.0,
+        "price":26.4036,
+        "change":-0.37,
+        "volume":7.0,
+        "holdings":286
+    },
+    {
+        "Symbol":"GSUS",
+        "Name":"Goldman Sachs MarketBeta U.S. Equity ETF",
+        "assetClass":"Equity",
+        "AUM":2633503500.0,
+        "price":88.94,
+        "change":-0.43,
+        "volume":39513.0,
+        "holdings":428
+    },
+    {
+        "Symbol":"QTEC",
+        "Name":"First Trust NASDAQ-100 Technology Sector Index Fund",
+        "assetClass":"Equity",
+        "AUM":2621821000.0,
+        "price":212.65,
+        "change":-0.45,
+        "volume":144094.0,
+        "holdings":47
+    },
+    {
+        "Symbol":"MLPX",
+        "Name":"Global X MLP & Energy Infrastructure ETF",
+        "assetClass":"Equity",
+        "AUM":2584388400.0,
+        "price":60.16,
+        "change":-0.81,
+        "volume":392029.0,
+        "holdings":27
+    },
+    {
+        "Symbol":"EWG",
+        "Name":"iShares MSCI Germany ETF",
+        "assetClass":"Equity",
+        "AUM":2576287500.0,
+        "price":42.12,
+        "change":-1.27,
+        "volume":1702898.0,
+        "holdings":60
+    },
+    {
+        "Symbol":"IVLU",
+        "Name":"iShares MSCI Intl Value Factor ETF",
+        "assetClass":"Equity",
+        "AUM":2572633300.0,
+        "price":35.17,
+        "change":-1.32,
+        "volume":463049.0,
+        "holdings":373
+    },
+    {
+        "Symbol":"FAS",
+        "Name":"Direxion Daily Financial Bull 3x Shares",
+        "assetClass":"Equity",
+        "AUM":2565403100.0,
+        "price":173.31,
+        "change":-1.71,
+        "volume":394963.0,
+        "holdings":89
+    },
+    {
+        "Symbol":"IYY",
+        "Name":"iShares Dow Jones U.S. ETF",
+        "assetClass":"Equity",
+        "AUM":2542737000.0,
+        "price":156.82,
+        "change":-0.48,
+        "volume":18023.0,
+        "holdings":1022
+    },
+    {
+        "Symbol":"SIL",
+        "Name":"Global X Silver Miners ETF",
+        "assetClass":"Equity",
+        "AUM":2511382500.0,
+        "price":54.98,
+        "change":-0.63,
+        "volume":836958.0,
+        "holdings":46
+    },
+    {
+        "Symbol":"MAGS",
+        "Name":"Roundhill Magnificent Seven ETF",
+        "assetClass":"Equity",
+        "AUM":2501771500.0,
+        "price":60.1,
+        "change":0.48,
+        "volume":1787948.0,
+        "holdings":25
+    },
+    {
+        "Symbol":"GCOW",
+        "Name":"Pacer Global Cash Cows Dividend ETF",
+        "assetClass":"Equity",
+        "AUM":2485588200.0,
+        "price":40.15,
+        "change":-1.35,
+        "volume":112193.0,
+        "holdings":105
+    },
+    {
+        "Symbol":"USCL",
+        "Name":"iShares Climate Conscious & Transition MSCI USA ETF",
+        "assetClass":"Equity",
+        "AUM":2481982700.0,
+        "price":76.0203,
+        "change":-0.38,
+        "volume":242.0,
+        "holdings":279
+    },
+    {
+        "Symbol":"BAI",
+        "Name":"iShares A.I. Innovation and Tech Active ETF",
+        "assetClass":"Equity",
+        "AUM":2475944400.0,
+        "price":30.86,
+        "change":-0.1,
+        "volume":310697.0,
+        "holdings":72
+    },
+    {
+        "Symbol":"FHLC",
+        "Name":"Fidelity MSCI Health Care Index ETF",
+        "assetClass":"Equity",
+        "AUM":2446947300.0,
+        "price":65.08,
+        "change":-1.45,
+        "volume":182494.0,
+        "holdings":326
+    },
+    {
+        "Symbol":"PRFZ",
+        "Name":"Invesco RAFI US 1500 Small-Mid ETF",
+        "assetClass":"Equity",
+        "AUM":2437015000.0,
+        "price":44.1602,
+        "change":-0.79,
+        "volume":71068.0,
+        "holdings":1706
+    },
+    {
+        "Symbol":"MDYV",
+        "Name":"SPDR S&P 400 Mid Cap Value ETF",
+        "assetClass":"Equity",
+        "AUM":2390328000.0,
+        "price":83.45,
+        "change":-0.67,
+        "volume":83190.0,
+        "holdings":296
+    },
+    {
+        "Symbol":"FELV",
+        "Name":"Fidelity Enhanced Large Cap Value ETF",
+        "assetClass":"Equity",
+        "AUM":2384649500.0,
+        "price":32.88,
+        "change":-0.63,
+        "volume":57446.0,
+        "holdings":334
+    },
+    {
+        "Symbol":"QLTY",
+        "Name":"GMO U.S. Quality ETF Shs",
+        "assetClass":"Equity",
+        "AUM":2378574800.0,
+        "price":34.79,
+        "change":-0.46,
+        "volume":98400.0,
+        "holdings":39
+    },
+    {
+        "Symbol":"FLIN",
+        "Name":"Franklin FTSE India ETF",
+        "assetClass":"Equity",
+        "AUM":2359962600.0,
+        "price":38.16,
+        "change":-1.04,
+        "volume":831068.0,
+        "holdings":266
+    },
+    {
+        "Symbol":"COWG",
+        "Name":"Pacer US Large Cap Cash Cows Growth Leaders ETF",
+        "assetClass":"Equity",
+        "AUM":2357304300.0,
+        "price":34.91,
+        "change":-0.94,
+        "volume":581025.0,
+        "holdings":102
+    },
+    {
+        "Symbol":"KOMP",
+        "Name":"SPDR S&P Kensho New Economies Composite ETF",
+        "assetClass":"Equity",
+        "AUM":2353855700.0,
+        "price":58.02,
+        "change":-0.67,
+        "volume":89009.0,
+        "holdings":452
+    },
+    {
+        "Symbol":"MDYG",
+        "Name":"SPDR S&P 400 Mid Cap Growth ETF",
+        "assetClass":"Equity",
+        "AUM":2352694300.0,
+        "price":89.95,
+        "change":-0.88,
+        "volume":41954.0,
+        "holdings":246
+    },
+    {
+        "Symbol":"IHDG",
+        "Name":"WisdomTree International Hedged Quality Dividend Growth Fund",
+        "assetClass":"Equity",
+        "AUM":2348960500.0,
+        "price":45.4,
+        "change":-0.46,
+        "volume":142816.0,
+        "holdings":269
+    },
+    {
+        "Symbol":"INTF",
+        "Name":"iShares International Equity Factor ETF",
+        "assetClass":"Equity",
+        "AUM":2339660300.0,
+        "price":35.45,
+        "change":-1.45,
+        "volume":127887.0,
+        "holdings":490
+    },
+    {
+        "Symbol":"IEV",
+        "Name":"iShares Europe ETF",
+        "assetClass":"Equity",
+        "AUM":2327349000.0,
+        "price":64.52,
+        "change":-1.48,
+        "volume":131841.0,
+        "holdings":378
+    },
+    {
+        "Symbol":"ARKW",
+        "Name":"ARK Next Generation Internet ETF",
+        "assetClass":"Equity",
+        "AUM":2318532000.0,
+        "price":156.45,
+        "change":-1.17,
+        "volume":336436.0,
+        "holdings":46
+    },
+    {
+        "Symbol":"FLJP",
+        "Name":"Franklin FTSE Japan ETF",
+        "assetClass":"Equity",
+        "AUM":2318076000.0,
+        "price":34.03,
+        "change":-1.33,
+        "volume":176500.0,
+        "holdings":488
+    },
+    {
+        "Symbol":"FNCL",
+        "Name":"Fidelity MSCI Financials Index ETF",
+        "assetClass":"Equity",
+        "AUM":2308570400.0,
+        "price":75.84,
+        "change":-0.6,
+        "volume":128807.0,
+        "holdings":395
+    },
+    {
+        "Symbol":"SPYX",
+        "Name":"SPDR S&P 500 Fossil Fuel Reserves Free ETF",
+        "assetClass":"Equity",
+        "AUM":2273671700.0,
+        "price":52.84,
+        "change":-0.49,
+        "volume":96030.0,
+        "holdings":492
+    },
+    {
+        "Symbol":"GRNY",
+        "Name":"Fundstrat Granny Shots US Large Cap ETF",
+        "assetClass":"Equity",
+        "AUM":2273469000.0,
+        "price":23.31,
+        "change":-0.38,
+        "volume":3133072.0,
+        "holdings":42
+    },
+    {
+        "Symbol":"PHO",
+        "Name":"Invesco Water Resources ETF",
+        "assetClass":"Equity",
+        "AUM":2249968600.0,
+        "price":73.22,
+        "change":-1.03,
+        "volume":40479.0,
+        "holdings":38
+    },
+    {
+        "Symbol":"HACK",
+        "Name":"Amplify Cybersecurity ETF",
+        "assetClass":"Equity",
+        "AUM":2218050000.0,
+        "price":82.58,
+        "change":-0.8,
+        "volume":74652.0,
+        "holdings":25
+    },
+    {
+        "Symbol":"RDVI",
+        "Name":"FT Vest Rising Dividend Achievers Target Income ETF",
+        "assetClass":"Equity",
+        "AUM":2212962300.0,
+        "price":25.41,
+        "change":-0.27,
+        "volume":305341.0,
+        "holdings":79
+    },
+    {
+        "Symbol":"JTEK",
+        "Name":"JPMorgan U.S. Tech Leaders ETF",
+        "assetClass":"Equity",
+        "AUM":2209551600.0,
+        "price":84.37,
+        "change":-0.41,
+        "volume":153378.0,
+        "holdings":59
+    },
+    {
+        "Symbol":"FXO",
+        "Name":"First Trust Financials AlphaDEX Fund",
+        "assetClass":"Equity",
+        "AUM":2193626000.0,
+        "price":58.85,
+        "change":-0.44,
+        "volume":123528.0,
+        "holdings":108
+    },
+    {
+        "Symbol":"XME",
+        "Name":"SPDR S&P Metals & Mining ETF",
+        "assetClass":"Equity",
+        "AUM":2181334800.0,
+        "price":80.65,
+        "change":0.65,
+        "volume":1498976.0,
+        "holdings":31
+    },
+    {
+        "Symbol":"PABU",
+        "Name":"iShares Paris-Aligned Climate Optimized MSCI USA ETF",
+        "assetClass":"Equity",
+        "AUM":2173762000.0,
+        "price":69.2503,
+        "change":-0.31,
+        "volume":10232.0,
+        "holdings":178
+    },
+    {
+        "Symbol":"SECT",
+        "Name":"Main Sector Rotation ETF",
+        "assetClass":"Equity",
+        "AUM":2162990000.0,
+        "price":59.96,
+        "change":-0.51,
+        "volume":45324.0,
+        "holdings":11
+    },
+    {
+        "Symbol":"HDEF",
+        "Name":"Xtrackers MSCI EAFE High Dividend Yield Equity ETF",
+        "assetClass":"Equity",
+        "AUM":2152495900.0,
+        "price":29.94,
+        "change":-1.67,
+        "volume":122904.0,
+        "holdings":142
+    },
+    {
+        "Symbol":"PXF",
+        "Name":"Invesco RAFI Developed Markets ex-U.S. ETF",
+        "assetClass":"Equity",
+        "AUM":2131747200.0,
+        "price":60.4722,
+        "change":-1.19,
+        "volume":78316.0,
+        "holdings":1148
+    },
+    {
+        "Symbol":"NLR",
+        "Name":"VanEck Uranium and Nuclear ETF",
+        "assetClass":"Equity",
+        "AUM":2128742000.0,
+        "price":115.22,
+        "change":0.05,
+        "volume":395951.0,
+        "holdings":27
+    },
+    {
+        "Symbol":"FESM",
+        "Name":"Fidelity Enhanced Small Cap ETF",
+        "assetClass":"Equity",
+        "AUM":2112428400.0,
+        "price":35.05,
+        "change":-1.18,
+        "volume":230408.0,
+        "holdings":606
+    },
+    {
+        "Symbol":"ACIO",
+        "Name":"Aptus Collared Investment Opportunity ETF",
+        "assetClass":"Equity",
+        "AUM":2053550200.0,
+        "price":42.305,
+        "change":-0.27,
+        "volume":102902.0,
+        "holdings":143
+    },
+    {
+        "Symbol":"ASHR",
+        "Name":"Xtrackers Harvest CSI 300 China A-Shares ETF",
+        "assetClass":"Equity",
+        "AUM":2021689200.0,
+        "price":31.5,
+        "change":0.74,
+        "volume":9033187.0,
+        "holdings":289
+    },
+    {
+        "Symbol":"SNPE",
+        "Name":"Xtrackers S&P 500 Scored & Screened ETF",
+        "assetClass":"Equity",
+        "AUM":2006121900.0,
+        "price":57.9,
+        "change":-0.41,
+        "volume":399546.0,
+        "holdings":325
+    },
+    {
+        "Symbol":"SMLF",
+        "Name":"iShares U.S. SmallCap Equity Factor ETF",
+        "assetClass":"Equity",
+        "AUM":2005965800.0,
+        "price":72.31,
+        "change":-0.43,
+        "volume":177491.0,
+        "holdings":858
+    },
+    {
+        "Symbol":"TNA",
+        "Name":"Direxion Daily Small Cap Bull 3x Shares",
+        "assetClass":"Equity",
+        "AUM":2000151000.0,
+        "price":40.46,
+        "change":-3.09,
+        "volume":12375061.0,
+        "holdings":12
+    }
+]
